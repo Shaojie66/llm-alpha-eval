@@ -1,0 +1,1201 @@
+case,method,rep,best_sharpe,p_value
+GARCH + Momentum,naive_iid,0,-4.1994,0.91
+GARCH + Momentum,naive_iid,1,-2.1002,0.328
+GARCH + Momentum,naive_iid,2,-0.7896,0.374
+GARCH + Momentum,naive_iid,3,-3.5316,0.672
+GARCH + Momentum,naive_iid,4,-0.8892,0.112
+GARCH + Momentum,naive_iid,5,-0.4118,0.634
+GARCH + Momentum,naive_iid,6,1.1797,0.292
+GARCH + Momentum,naive_iid,7,-1.2859,0.102
+GARCH + Momentum,naive_iid,8,-5.3189,0.948
+GARCH + Momentum,naive_iid,9,1.7199,0.216
+GARCH + Momentum,naive_iid,10,-2.8197,0.568
+GARCH + Momentum,naive_iid,11,-3.1908,0.796
+GARCH + Momentum,naive_iid,12,-2.3662,0.752
+GARCH + Momentum,naive_iid,13,-1.4427,0.282
+GARCH + Momentum,naive_iid,14,-3.171,0.76
+GARCH + Momentum,naive_iid,15,-1.7709,0.64
+GARCH + Momentum,naive_iid,16,0.617,0.02
+GARCH + Momentum,naive_iid,17,-1.626,0.58
+GARCH + Momentum,naive_iid,18,0.2464,0.022
+GARCH + Momentum,naive_iid,19,-2.8191,0.762
+GARCH + Momentum,naive_iid,20,-1.8576,0.586
+GARCH + Momentum,naive_iid,21,-1.3702,0.492
+GARCH + Momentum,naive_iid,22,-3.1823,0.73
+GARCH + Momentum,naive_iid,23,-2.7177,0.114
+GARCH + Momentum,naive_iid,24,-2.8675,0.762
+GARCH + Momentum,naive_iid,25,-3.235,0.634
+GARCH + Momentum,naive_iid,26,-2.088,0.486
+GARCH + Momentum,naive_iid,27,0.6476,0.262
+GARCH + Momentum,naive_iid,28,-1.7372,0.728
+GARCH + Momentum,naive_iid,29,-1.7914,0.402
+GARCH + Momentum,naive_iid,30,0.0466,0.108
+GARCH + Momentum,naive_iid,31,-2.2893,0.386
+GARCH + Momentum,naive_iid,32,-0.396,0.314
+GARCH + Momentum,naive_iid,33,-0.944,0.684
+GARCH + Momentum,naive_iid,34,-3.2034,0.766
+GARCH + Momentum,naive_iid,35,-2.2998,0.764
+GARCH + Momentum,naive_iid,36,-0.1393,0.318
+GARCH + Momentum,naive_iid,37,-1.7961,0.906
+GARCH + Momentum,naive_iid,38,-0.2823,0.306
+GARCH + Momentum,naive_iid,39,-0.5149,0.026
+GARCH + Momentum,naive_iid,40,-3.6513,0.708
+GARCH + Momentum,naive_iid,41,-1.6453,0.176
+GARCH + Momentum,naive_iid,42,-2.1202,0.726
+GARCH + Momentum,naive_iid,43,-0.6557,0.366
+GARCH + Momentum,naive_iid,44,-1.3368,0.412
+GARCH + Momentum,naive_iid,45,-0.1978,0.038
+GARCH + Momentum,naive_iid,46,-2.6507,0.572
+GARCH + Momentum,naive_iid,47,-1.787,0.902
+GARCH + Momentum,naive_iid,48,-2.677,0.436
+GARCH + Momentum,naive_iid,49,-1.8139,0.67
+GARCH + Momentum,naive_iid,50,-2.2056,0.906
+GARCH + Momentum,naive_iid,51,-4.2063,0.866
+GARCH + Momentum,naive_iid,52,-1.1116,0.306
+GARCH + Momentum,naive_iid,53,-1.5101,0.854
+GARCH + Momentum,naive_iid,54,-2.5317,0.442
+GARCH + Momentum,naive_iid,55,-1.1502,0.336
+GARCH + Momentum,naive_iid,56,-2.3899,0.278
+GARCH + Momentum,naive_iid,57,0.6514,0.176
+GARCH + Momentum,naive_iid,58,-2.9662,0.842
+GARCH + Momentum,naive_iid,59,-1.0271,0.308
+GARCH + Momentum,naive_iid,60,-2.2741,0.658
+GARCH + Momentum,naive_iid,61,-5.0432,0.95
+GARCH + Momentum,naive_iid,62,-2.718,0.608
+GARCH + Momentum,naive_iid,63,-4.4067,0.836
+GARCH + Momentum,naive_iid,64,-1.3196,0.408
+GARCH + Momentum,naive_iid,65,-0.0243,0.23
+GARCH + Momentum,naive_iid,66,-1.7136,0.35
+GARCH + Momentum,naive_iid,67,-2.9456,0.928
+GARCH + Momentum,naive_iid,68,-1.3053,0.354
+GARCH + Momentum,naive_iid,69,-2.7197,0.298
+GARCH + Momentum,naive_iid,70,1.1524,0.05
+GARCH + Momentum,naive_iid,71,-3.549,0.758
+GARCH + Momentum,naive_iid,72,-3.1338,0.83
+GARCH + Momentum,naive_iid,73,-3.1576,0.846
+GARCH + Momentum,naive_iid,74,1.463,0.03
+GARCH + Momentum,naive_iid,75,-1.4145,0.606
+GARCH + Momentum,naive_iid,76,-2.4197,0.6
+GARCH + Momentum,naive_iid,77,-3.9201,0.904
+GARCH + Momentum,naive_iid,78,-2.8024,0.776
+GARCH + Momentum,naive_iid,79,-0.3169,0.492
+GARCH + Momentum,naive_iid,80,-1.6043,0.222
+GARCH + Momentum,naive_iid,81,-0.7304,0.392
+GARCH + Momentum,naive_iid,82,-2.1136,0.862
+GARCH + Momentum,naive_iid,83,-0.5558,0.384
+GARCH + Momentum,naive_iid,84,-3.5999,0.936
+GARCH + Momentum,naive_iid,85,-1.195,0.568
+GARCH + Momentum,naive_iid,86,-1.9171,0.822
+GARCH + Momentum,naive_iid,87,-1.9036,0.702
+GARCH + Momentum,naive_iid,88,-1.9045,0.634
+GARCH + Momentum,naive_iid,89,-3.5509,0.96
+GARCH + Momentum,naive_iid,90,-4.4212,0.61
+GARCH + Momentum,naive_iid,91,-3.0344,0.874
+GARCH + Momentum,naive_iid,92,-0.2956,0.034
+GARCH + Momentum,naive_iid,93,-1.9395,0.166
+GARCH + Momentum,naive_iid,94,1.2903,0.104
+GARCH + Momentum,naive_iid,95,-3.1485,0.922
+GARCH + Momentum,naive_iid,96,-3.9946,0.938
+GARCH + Momentum,naive_iid,97,-0.9338,0.796
+GARCH + Momentum,naive_iid,98,-1.3918,0.658
+GARCH + Momentum,naive_iid,99,-2.3205,0.952
+GARCH + Momentum,naive_iid,100,-1.9956,0.54
+GARCH + Momentum,naive_iid,101,-1.7608,0.226
+GARCH + Momentum,naive_iid,102,-1.4186,0.042
+GARCH + Momentum,naive_iid,103,-3.3419,0.738
+GARCH + Momentum,naive_iid,104,-0.2924,0.512
+GARCH + Momentum,naive_iid,105,-0.6834,0.746
+GARCH + Momentum,naive_iid,106,-1.9936,0.646
+GARCH + Momentum,naive_iid,107,-1.3013,0.396
+GARCH + Momentum,naive_iid,108,-1.2976,0.354
+GARCH + Momentum,naive_iid,109,-2.0625,0.462
+GARCH + Momentum,naive_iid,110,-2.7151,0.64
+GARCH + Momentum,naive_iid,111,0.7312,0.122
+GARCH + Momentum,naive_iid,112,-1.7923,0.284
+GARCH + Momentum,naive_iid,113,-3.3438,0.918
+GARCH + Momentum,naive_iid,114,-3.0828,0.618
+GARCH + Momentum,naive_iid,115,-1.131,0.728
+GARCH + Momentum,naive_iid,116,-1.2751,0.16
+GARCH + Momentum,naive_iid,117,-2.7625,0.84
+GARCH + Momentum,naive_iid,118,-3.5053,0.768
+GARCH + Momentum,naive_iid,119,-2.9682,0.95
+GARCH + Momentum,naive_iid,120,-3.9661,0.692
+GARCH + Momentum,naive_iid,121,-1.8221,0.504
+GARCH + Momentum,naive_iid,122,-4.808,0.938
+GARCH + Momentum,naive_iid,123,-3.474,0.586
+GARCH + Momentum,naive_iid,124,-2.2745,0.112
+GARCH + Momentum,naive_iid,125,-0.6879,0.88
+GARCH + Momentum,naive_iid,126,0.1358,0.116
+GARCH + Momentum,naive_iid,127,0.912,0.372
+GARCH + Momentum,naive_iid,128,-1.9343,0.38
+GARCH + Momentum,naive_iid,129,-1.4205,0.614
+GARCH + Momentum,naive_iid,130,-3.476,0.728
+GARCH + Momentum,naive_iid,131,-0.5754,0.172
+GARCH + Momentum,naive_iid,132,-0.8199,0.074
+GARCH + Momentum,naive_iid,133,-1.8614,0.714
+GARCH + Momentum,naive_iid,134,0.1391,0.534
+GARCH + Momentum,naive_iid,135,-2.3411,0.404
+GARCH + Momentum,naive_iid,136,-2.0363,0.686
+GARCH + Momentum,naive_iid,137,-2.2321,0.542
+GARCH + Momentum,naive_iid,138,-1.4815,0.428
+GARCH + Momentum,naive_iid,139,-1.2956,0.344
+GARCH + Momentum,naive_iid,140,-2.6152,0.69
+GARCH + Momentum,naive_iid,141,-1.7192,0.626
+GARCH + Momentum,naive_iid,142,-0.2432,0.164
+GARCH + Momentum,naive_iid,143,-2.5247,0.34
+GARCH + Momentum,naive_iid,144,-3.8793,0.684
+GARCH + Momentum,naive_iid,145,-3.3217,0.51
+GARCH + Momentum,naive_iid,146,0.5397,0.812
+GARCH + Momentum,naive_iid,147,-3.6483,0.966
+GARCH + Momentum,naive_iid,148,-2.5163,0.394
+GARCH + Momentum,naive_iid,149,-0.778,0.658
+GARCH + Momentum,naive_iid,150,-3.3082,0.488
+GARCH + Momentum,naive_iid,151,-3.3934,0.458
+GARCH + Momentum,naive_iid,152,0.978,0.414
+GARCH + Momentum,naive_iid,153,-0.2194,0.604
+GARCH + Momentum,naive_iid,154,0.8243,0.37
+GARCH + Momentum,naive_iid,155,-4.6724,0.98
+GARCH + Momentum,naive_iid,156,-1.609,0.668
+GARCH + Momentum,naive_iid,157,-0.845,0.73
+GARCH + Momentum,naive_iid,158,0.1281,0.09
+GARCH + Momentum,naive_iid,159,-2.4861,0.498
+GARCH + Momentum,naive_iid,160,-2.6886,0.626
+GARCH + Momentum,naive_iid,161,-2.7058,0.452
+GARCH + Momentum,naive_iid,162,-4.2454,0.724
+GARCH + Momentum,naive_iid,163,-0.3414,0.288
+GARCH + Momentum,naive_iid,164,1.3838,0.126
+GARCH + Momentum,naive_iid,165,-4.3857,0.626
+GARCH + Momentum,naive_iid,166,1.1671,0.168
+GARCH + Momentum,naive_iid,167,-2.3626,0.322
+GARCH + Momentum,naive_iid,168,-3.7714,0.536
+GARCH + Momentum,naive_iid,169,-1.5621,0.56
+GARCH + Momentum,naive_iid,170,-1.7858,0.494
+GARCH + Momentum,naive_iid,171,-2.548,0.362
+GARCH + Momentum,naive_iid,172,-2.3146,0.858
+GARCH + Momentum,naive_iid,173,-1.4977,0.644
+GARCH + Momentum,naive_iid,174,0.3362,0.17
+GARCH + Momentum,naive_iid,175,-2.0474,0.502
+GARCH + Momentum,naive_iid,176,-0.915,0.464
+GARCH + Momentum,naive_iid,177,-1.9596,0.978
+GARCH + Momentum,naive_iid,178,-2.3328,0.142
+GARCH + Momentum,naive_iid,179,0.0255,0.844
+GARCH + Momentum,naive_iid,180,-1.3709,0.642
+GARCH + Momentum,naive_iid,181,-5.2082,0.562
+GARCH + Momentum,naive_iid,182,-4.2927,0.636
+GARCH + Momentum,naive_iid,183,-0.4707,0.428
+GARCH + Momentum,naive_iid,184,-2.0071,0.588
+GARCH + Momentum,naive_iid,185,-0.9857,0.454
+GARCH + Momentum,naive_iid,186,-0.3406,0.688
+GARCH + Momentum,naive_iid,187,-0.4855,0.264
+GARCH + Momentum,naive_iid,188,-2.9505,0.838
+GARCH + Momentum,naive_iid,189,-1.5388,0.634
+GARCH + Momentum,naive_iid,190,-3.6654,0.754
+GARCH + Momentum,naive_iid,191,-0.1266,0.432
+GARCH + Momentum,naive_iid,192,-1.0466,0.534
+GARCH + Momentum,naive_iid,193,-3.5273,0.984
+GARCH + Momentum,naive_iid,194,0.0944,0.364
+GARCH + Momentum,naive_iid,195,0.6831,0.122
+GARCH + Momentum,naive_iid,196,-2.1396,0.682
+GARCH + Momentum,naive_iid,197,-1.6473,0.604
+GARCH + Momentum,naive_iid,198,-1.7091,0.242
+GARCH + Momentum,naive_iid,199,-2.9191,0.952
+GARCH + Momentum,block7d_hour,0,-4.1994,0.944
+GARCH + Momentum,block7d_hour,1,-2.1002,0.55
+GARCH + Momentum,block7d_hour,2,-0.7896,0.374
+GARCH + Momentum,block7d_hour,3,-3.5316,0.62
+GARCH + Momentum,block7d_hour,4,-0.8892,0.04
+GARCH + Momentum,block7d_hour,5,-0.4118,0.656
+GARCH + Momentum,block7d_hour,6,1.1797,0.29
+GARCH + Momentum,block7d_hour,7,-1.2859,0.08
+GARCH + Momentum,block7d_hour,8,-5.3189,0.926
+GARCH + Momentum,block7d_hour,9,1.7199,0.2
+GARCH + Momentum,block7d_hour,10,-2.8197,0.564
+GARCH + Momentum,block7d_hour,11,-3.1908,0.77
+GARCH + Momentum,block7d_hour,12,-2.3662,0.686
+GARCH + Momentum,block7d_hour,13,-1.4427,0.354
+GARCH + Momentum,block7d_hour,14,-3.171,0.864
+GARCH + Momentum,block7d_hour,15,-1.7709,0.81
+GARCH + Momentum,block7d_hour,16,0.617,0.008
+GARCH + Momentum,block7d_hour,17,-1.626,0.624
+GARCH + Momentum,block7d_hour,18,0.2464,0.042
+GARCH + Momentum,block7d_hour,19,-2.8191,0.862
+GARCH + Momentum,block7d_hour,20,-1.8576,0.366
+GARCH + Momentum,block7d_hour,21,-1.3702,0.628
+GARCH + Momentum,block7d_hour,22,-3.1823,0.626
+GARCH + Momentum,block7d_hour,23,-2.7177,0.064
+GARCH + Momentum,block7d_hour,24,-2.8675,0.79
+GARCH + Momentum,block7d_hour,25,-3.235,0.548
+GARCH + Momentum,block7d_hour,26,-2.088,0.43
+GARCH + Momentum,block7d_hour,27,0.6476,0.144
+GARCH + Momentum,block7d_hour,28,-1.7372,0.632
+GARCH + Momentum,block7d_hour,29,-1.7914,0.63
+GARCH + Momentum,block7d_hour,30,0.0466,0.08
+GARCH + Momentum,block7d_hour,31,-2.2893,0.366
+GARCH + Momentum,block7d_hour,32,-0.396,0.328
+GARCH + Momentum,block7d_hour,33,-0.944,0.898
+GARCH + Momentum,block7d_hour,34,-3.2034,0.56
+GARCH + Momentum,block7d_hour,35,-2.2998,0.686
+GARCH + Momentum,block7d_hour,36,-0.1393,0.508
+GARCH + Momentum,block7d_hour,37,-1.7961,0.808
+GARCH + Momentum,block7d_hour,38,-0.2823,0.234
+GARCH + Momentum,block7d_hour,39,-0.5149,0.038
+GARCH + Momentum,block7d_hour,40,-3.6513,0.502
+GARCH + Momentum,block7d_hour,41,-1.6453,0.194
+GARCH + Momentum,block7d_hour,42,-2.1202,0.63
+GARCH + Momentum,block7d_hour,43,-0.6557,0.546
+GARCH + Momentum,block7d_hour,44,-1.3368,0.43
+GARCH + Momentum,block7d_hour,45,-0.1978,0.03
+GARCH + Momentum,block7d_hour,46,-2.6507,0.554
+GARCH + Momentum,block7d_hour,47,-1.787,0.904
+GARCH + Momentum,block7d_hour,48,-2.677,0.366
+GARCH + Momentum,block7d_hour,49,-1.8139,0.396
+GARCH + Momentum,block7d_hour,50,-2.2056,0.946
+GARCH + Momentum,block7d_hour,51,-4.2063,0.744
+GARCH + Momentum,block7d_hour,52,-1.1116,0.314
+GARCH + Momentum,block7d_hour,53,-1.5101,0.93
+GARCH + Momentum,block7d_hour,54,-2.5317,0.202
+GARCH + Momentum,block7d_hour,55,-1.1502,0.216
+GARCH + Momentum,block7d_hour,56,-2.3899,0.496
+GARCH + Momentum,block7d_hour,57,0.6514,0.312
+GARCH + Momentum,block7d_hour,58,-2.9662,0.802
+GARCH + Momentum,block7d_hour,59,-1.0271,0.324
+GARCH + Momentum,block7d_hour,60,-2.2741,0.504
+GARCH + Momentum,block7d_hour,61,-5.0432,0.924
+GARCH + Momentum,block7d_hour,62,-2.718,0.876
+GARCH + Momentum,block7d_hour,63,-4.4067,0.74
+GARCH + Momentum,block7d_hour,64,-1.3196,0.234
+GARCH + Momentum,block7d_hour,65,-0.0243,0.342
+GARCH + Momentum,block7d_hour,66,-1.7136,0.274
+GARCH + Momentum,block7d_hour,67,-2.9456,0.928
+GARCH + Momentum,block7d_hour,68,-1.3053,0.278
+GARCH + Momentum,block7d_hour,69,-2.7197,0.25
+GARCH + Momentum,block7d_hour,70,1.1524,0.036
+GARCH + Momentum,block7d_hour,71,-3.549,0.854
+GARCH + Momentum,block7d_hour,72,-3.1338,0.75
+GARCH + Momentum,block7d_hour,73,-3.1576,0.808
+GARCH + Momentum,block7d_hour,74,1.463,0.104
+GARCH + Momentum,block7d_hour,75,-1.4145,0.418
+GARCH + Momentum,block7d_hour,76,-2.4197,0.492
+GARCH + Momentum,block7d_hour,77,-3.9201,0.838
+GARCH + Momentum,block7d_hour,78,-2.8024,0.81
+GARCH + Momentum,block7d_hour,79,-0.3169,0.492
+GARCH + Momentum,block7d_hour,80,-1.6043,0.156
+GARCH + Momentum,block7d_hour,81,-0.7304,0.71
+GARCH + Momentum,block7d_hour,82,-2.1136,0.822
+GARCH + Momentum,block7d_hour,83,-0.5558,0.156
+GARCH + Momentum,block7d_hour,84,-3.5999,0.92
+GARCH + Momentum,block7d_hour,85,-1.195,0.634
+GARCH + Momentum,block7d_hour,86,-1.9171,0.638
+GARCH + Momentum,block7d_hour,87,-1.9036,0.672
+GARCH + Momentum,block7d_hour,88,-1.9045,0.508
+GARCH + Momentum,block7d_hour,89,-3.5509,0.968
+GARCH + Momentum,block7d_hour,90,-4.4212,0.534
+GARCH + Momentum,block7d_hour,91,-3.0344,0.966
+GARCH + Momentum,block7d_hour,92,-0.2956,0.032
+GARCH + Momentum,block7d_hour,93,-1.9395,0.08
+GARCH + Momentum,block7d_hour,94,1.2903,0.192
+GARCH + Momentum,block7d_hour,95,-3.1485,0.846
+GARCH + Momentum,block7d_hour,96,-3.9946,0.96
+GARCH + Momentum,block7d_hour,97,-0.9338,0.726
+GARCH + Momentum,block7d_hour,98,-1.3918,0.534
+GARCH + Momentum,block7d_hour,99,-2.3205,0.964
+GARCH + Momentum,block7d_hour,100,-1.9956,0.366
+GARCH + Momentum,block7d_hour,101,-1.7608,0.312
+GARCH + Momentum,block7d_hour,102,-1.4186,0.034
+GARCH + Momentum,block7d_hour,103,-3.3419,0.668
+GARCH + Momentum,block7d_hour,104,-0.2924,0.462
+GARCH + Momentum,block7d_hour,105,-0.6834,0.792
+GARCH + Momentum,block7d_hour,106,-1.9936,0.566
+GARCH + Momentum,block7d_hour,107,-1.3013,0.334
+GARCH + Momentum,block7d_hour,108,-1.2976,0.402
+GARCH + Momentum,block7d_hour,109,-2.0625,0.374
+GARCH + Momentum,block7d_hour,110,-2.7151,0.608
+GARCH + Momentum,block7d_hour,111,0.7312,0.07
+GARCH + Momentum,block7d_hour,112,-1.7923,0.164
+GARCH + Momentum,block7d_hour,113,-3.3438,0.886
+GARCH + Momentum,block7d_hour,114,-3.0828,0.488
+GARCH + Momentum,block7d_hour,115,-1.131,0.446
+GARCH + Momentum,block7d_hour,116,-1.2751,0.08
+GARCH + Momentum,block7d_hour,117,-2.7625,0.678
+GARCH + Momentum,block7d_hour,118,-3.5053,0.506
+GARCH + Momentum,block7d_hour,119,-2.9682,0.916
+GARCH + Momentum,block7d_hour,120,-3.9661,0.854
+GARCH + Momentum,block7d_hour,121,-1.8221,0.526
+GARCH + Momentum,block7d_hour,122,-4.808,0.92
+GARCH + Momentum,block7d_hour,123,-3.474,0.546
+GARCH + Momentum,block7d_hour,124,-2.2745,0.278
+GARCH + Momentum,block7d_hour,125,-0.6879,0.902
+GARCH + Momentum,block7d_hour,126,0.1358,0.068
+GARCH + Momentum,block7d_hour,127,0.912,0.472
+GARCH + Momentum,block7d_hour,128,-1.9343,0.238
+GARCH + Momentum,block7d_hour,129,-1.4205,0.608
+GARCH + Momentum,block7d_hour,130,-3.476,0.662
+GARCH + Momentum,block7d_hour,131,-0.5754,0.264
+GARCH + Momentum,block7d_hour,132,-0.8199,0.218
+GARCH + Momentum,block7d_hour,133,-1.8614,0.874
+GARCH + Momentum,block7d_hour,134,0.1391,0.7
+GARCH + Momentum,block7d_hour,135,-2.3411,0.364
+GARCH + Momentum,block7d_hour,136,-2.0363,0.64
+GARCH + Momentum,block7d_hour,137,-2.2321,0.236
+GARCH + Momentum,block7d_hour,138,-1.4815,0.162
+GARCH + Momentum,block7d_hour,139,-1.2956,0.158
+GARCH + Momentum,block7d_hour,140,-2.6152,0.672
+GARCH + Momentum,block7d_hour,141,-1.7192,0.506
+GARCH + Momentum,block7d_hour,142,-0.2432,0.22
+GARCH + Momentum,block7d_hour,143,-2.5247,0.19
+GARCH + Momentum,block7d_hour,144,-3.8793,0.444
+GARCH + Momentum,block7d_hour,145,-3.3217,0.546
+GARCH + Momentum,block7d_hour,146,0.5397,0.668
+GARCH + Momentum,block7d_hour,147,-3.6483,0.912
+GARCH + Momentum,block7d_hour,148,-2.5163,0.598
+GARCH + Momentum,block7d_hour,149,-0.778,0.558
+GARCH + Momentum,block7d_hour,150,-3.3082,0.736
+GARCH + Momentum,block7d_hour,151,-3.3934,0.434
+GARCH + Momentum,block7d_hour,152,0.978,0.53
+GARCH + Momentum,block7d_hour,153,-0.2194,0.722
+GARCH + Momentum,block7d_hour,154,0.8243,0.27
+GARCH + Momentum,block7d_hour,155,-4.6724,0.964
+GARCH + Momentum,block7d_hour,156,-1.609,0.588
+GARCH + Momentum,block7d_hour,157,-0.845,0.766
+GARCH + Momentum,block7d_hour,158,0.1281,0.152
+GARCH + Momentum,block7d_hour,159,-2.4861,0.378
+GARCH + Momentum,block7d_hour,160,-2.6886,0.376
+GARCH + Momentum,block7d_hour,161,-2.7058,0.438
+GARCH + Momentum,block7d_hour,162,-4.2454,0.542
+GARCH + Momentum,block7d_hour,163,-0.3414,0.484
+GARCH + Momentum,block7d_hour,164,1.3838,0.134
+GARCH + Momentum,block7d_hour,165,-4.3857,0.858
+GARCH + Momentum,block7d_hour,166,1.1671,0.082
+GARCH + Momentum,block7d_hour,167,-2.3626,0.254
+GARCH + Momentum,block7d_hour,168,-3.7714,0.518
+GARCH + Momentum,block7d_hour,169,-1.5621,0.688
+GARCH + Momentum,block7d_hour,170,-1.7858,0.394
+GARCH + Momentum,block7d_hour,171,-2.548,0.574
+GARCH + Momentum,block7d_hour,172,-2.3146,0.846
+GARCH + Momentum,block7d_hour,173,-1.4977,0.654
+GARCH + Momentum,block7d_hour,174,0.3362,0.152
+GARCH + Momentum,block7d_hour,175,-2.0474,0.582
+GARCH + Momentum,block7d_hour,176,-0.915,0.636
+GARCH + Momentum,block7d_hour,177,-1.9596,0.966
+GARCH + Momentum,block7d_hour,178,-2.3328,0.052
+GARCH + Momentum,block7d_hour,179,0.0255,0.784
+GARCH + Momentum,block7d_hour,180,-1.3709,0.596
+GARCH + Momentum,block7d_hour,181,-5.2082,0.586
+GARCH + Momentum,block7d_hour,182,-4.2927,0.5
+GARCH + Momentum,block7d_hour,183,-0.4707,0.666
+GARCH + Momentum,block7d_hour,184,-2.0071,0.558
+GARCH + Momentum,block7d_hour,185,-0.9857,0.268
+GARCH + Momentum,block7d_hour,186,-0.3406,0.68
+GARCH + Momentum,block7d_hour,187,-0.4855,0.186
+GARCH + Momentum,block7d_hour,188,-2.9505,0.888
+GARCH + Momentum,block7d_hour,189,-1.5388,0.608
+GARCH + Momentum,block7d_hour,190,-3.6654,0.758
+GARCH + Momentum,block7d_hour,191,-0.1266,0.44
+GARCH + Momentum,block7d_hour,192,-1.0466,0.364
+GARCH + Momentum,block7d_hour,193,-3.5273,0.982
+GARCH + Momentum,block7d_hour,194,0.0944,0.406
+GARCH + Momentum,block7d_hour,195,0.6831,0.054
+GARCH + Momentum,block7d_hour,196,-2.1396,0.606
+GARCH + Momentum,block7d_hour,197,-1.6473,0.732
+GARCH + Momentum,block7d_hour,198,-1.7091,0.478
+GARCH + Momentum,block7d_hour,199,-2.9191,0.934
+GARCH + Vol-Gated Mom,naive_iid,0,-2.5119,0.494
+GARCH + Vol-Gated Mom,naive_iid,1,-1.9172,0.312
+GARCH + Vol-Gated Mom,naive_iid,2,-0.9186,0.32
+GARCH + Vol-Gated Mom,naive_iid,3,-1.9899,0.252
+GARCH + Vol-Gated Mom,naive_iid,4,-0.858,0.156
+GARCH + Vol-Gated Mom,naive_iid,5,-0.1933,0.38
+GARCH + Vol-Gated Mom,naive_iid,6,-1.6967,0.898
+GARCH + Vol-Gated Mom,naive_iid,7,-0.0657,0.038
+GARCH + Vol-Gated Mom,naive_iid,8,-5.4169,0.966
+GARCH + Vol-Gated Mom,naive_iid,9,-3.7864,1.0
+GARCH + Vol-Gated Mom,naive_iid,10,-2.9463,0.658
+GARCH + Vol-Gated Mom,naive_iid,11,-2.0063,0.416
+GARCH + Vol-Gated Mom,naive_iid,12,-4.0704,0.968
+GARCH + Vol-Gated Mom,naive_iid,13,-1.3009,0.294
+GARCH + Vol-Gated Mom,naive_iid,14,-2.7023,0.642
+GARCH + Vol-Gated Mom,naive_iid,15,-1.9937,0.632
+GARCH + Vol-Gated Mom,naive_iid,16,-0.711,0.216
+GARCH + Vol-Gated Mom,naive_iid,17,-1.8608,0.594
+GARCH + Vol-Gated Mom,naive_iid,18,-0.4532,0.128
+GARCH + Vol-Gated Mom,naive_iid,19,-3.7654,0.932
+GARCH + Vol-Gated Mom,naive_iid,20,-1.997,0.608
+GARCH + Vol-Gated Mom,naive_iid,21,-3.4766,0.884
+GARCH + Vol-Gated Mom,naive_iid,22,-2.389,0.48
+GARCH + Vol-Gated Mom,naive_iid,23,-4.0024,0.656
+GARCH + Vol-Gated Mom,naive_iid,24,-2.8134,0.772
+GARCH + Vol-Gated Mom,naive_iid,25,-2.1392,0.366
+GARCH + Vol-Gated Mom,naive_iid,26,-3.8192,0.906
+GARCH + Vol-Gated Mom,naive_iid,27,-1.693,0.844
+GARCH + Vol-Gated Mom,naive_iid,28,-4.2936,0.99
+GARCH + Vol-Gated Mom,naive_iid,29,-4.1128,0.964
+GARCH + Vol-Gated Mom,naive_iid,30,-0.5829,0.242
+GARCH + Vol-Gated Mom,naive_iid,31,-1.7985,0.302
+GARCH + Vol-Gated Mom,naive_iid,32,-1.4374,0.524
+GARCH + Vol-Gated Mom,naive_iid,33,-0.1535,0.26
+GARCH + Vol-Gated Mom,naive_iid,34,-4.0902,0.914
+GARCH + Vol-Gated Mom,naive_iid,35,-2.5994,0.75
+GARCH + Vol-Gated Mom,naive_iid,36,-0.4453,0.338
+GARCH + Vol-Gated Mom,naive_iid,37,-5.3393,1.0
+GARCH + Vol-Gated Mom,naive_iid,38,-3.2578,0.972
+GARCH + Vol-Gated Mom,naive_iid,39,-1.7773,0.284
+GARCH + Vol-Gated Mom,naive_iid,40,-1.9271,0.222
+GARCH + Vol-Gated Mom,naive_iid,41,-3.1055,0.638
+GARCH + Vol-Gated Mom,naive_iid,42,-2.6588,0.73
+GARCH + Vol-Gated Mom,naive_iid,43,-3.8718,0.964
+GARCH + Vol-Gated Mom,naive_iid,44,-3.0241,0.838
+GARCH + Vol-Gated Mom,naive_iid,45,-2.5013,0.702
+GARCH + Vol-Gated Mom,naive_iid,46,-1.48,0.216
+GARCH + Vol-Gated Mom,naive_iid,47,-2.3444,0.878
+GARCH + Vol-Gated Mom,naive_iid,48,-2.2123,0.416
+GARCH + Vol-Gated Mom,naive_iid,49,-0.248,0.146
+GARCH + Vol-Gated Mom,naive_iid,50,-1.0868,0.5
+GARCH + Vol-Gated Mom,naive_iid,51,-4.3457,0.88
+GARCH + Vol-Gated Mom,naive_iid,52,-5.4921,1.0
+GARCH + Vol-Gated Mom,naive_iid,53,-4.8857,1.0
+GARCH + Vol-Gated Mom,naive_iid,54,-3.7686,0.842
+GARCH + Vol-Gated Mom,naive_iid,55,-1.115,0.358
+GARCH + Vol-Gated Mom,naive_iid,56,0.2983,0.012
+GARCH + Vol-Gated Mom,naive_iid,57,-2.0757,0.84
+GARCH + Vol-Gated Mom,naive_iid,58,-3.1888,0.834
+GARCH + Vol-Gated Mom,naive_iid,59,-3.9093,0.968
+GARCH + Vol-Gated Mom,naive_iid,60,-2.6789,0.69
+GARCH + Vol-Gated Mom,naive_iid,61,-2.6205,0.394
+GARCH + Vol-Gated Mom,naive_iid,62,-4.3764,0.946
+GARCH + Vol-Gated Mom,naive_iid,63,-2.2284,0.302
+GARCH + Vol-Gated Mom,naive_iid,64,-2.9044,0.82
+GARCH + Vol-Gated Mom,naive_iid,65,1.075,0.034
+GARCH + Vol-Gated Mom,naive_iid,66,-4.1727,0.944
+GARCH + Vol-Gated Mom,naive_iid,67,-0.4156,0.108
+GARCH + Vol-Gated Mom,naive_iid,68,-1.9973,0.528
+GARCH + Vol-Gated Mom,naive_iid,69,-4.8337,0.944
+GARCH + Vol-Gated Mom,naive_iid,70,-2.5642,0.858
+GARCH + Vol-Gated Mom,naive_iid,71,-3.7676,0.786
+GARCH + Vol-Gated Mom,naive_iid,72,-1.864,0.452
+GARCH + Vol-Gated Mom,naive_iid,73,-2.8232,0.682
+GARCH + Vol-Gated Mom,naive_iid,74,-1.8292,0.72
+GARCH + Vol-Gated Mom,naive_iid,75,-1.1729,0.44
+GARCH + Vol-Gated Mom,naive_iid,76,-3.216,0.726
+GARCH + Vol-Gated Mom,naive_iid,77,-4.3591,0.922
+GARCH + Vol-Gated Mom,naive_iid,78,-5.3336,0.988
+GARCH + Vol-Gated Mom,naive_iid,79,-0.3174,0.328
+GARCH + Vol-Gated Mom,naive_iid,80,-2.1816,0.428
+GARCH + Vol-Gated Mom,naive_iid,81,-2.2589,0.826
+GARCH + Vol-Gated Mom,naive_iid,82,-3.0611,0.91
+GARCH + Vol-Gated Mom,naive_iid,83,-3.2364,0.926
+GARCH + Vol-Gated Mom,naive_iid,84,-3.3802,0.882
+GARCH + Vol-Gated Mom,naive_iid,85,-3.3592,0.966
+GARCH + Vol-Gated Mom,naive_iid,86,-4.9754,1.0
+GARCH + Vol-Gated Mom,naive_iid,87,-3.1587,0.882
+GARCH + Vol-Gated Mom,naive_iid,88,-3.3487,0.926
+GARCH + Vol-Gated Mom,naive_iid,89,-4.9546,0.992
+GARCH + Vol-Gated Mom,naive_iid,90,-4.155,0.688
+GARCH + Vol-Gated Mom,naive_iid,91,-0.5682,0.218
+GARCH + Vol-Gated Mom,naive_iid,92,-2.769,0.588
+GARCH + Vol-Gated Mom,naive_iid,93,-2.7539,0.614
+GARCH + Vol-Gated Mom,naive_iid,94,0.9395,0.142
+GARCH + Vol-Gated Mom,naive_iid,95,-1.3028,0.364
+GARCH + Vol-Gated Mom,naive_iid,96,0.4446,0.02
+GARCH + Vol-Gated Mom,naive_iid,97,-0.1064,0.35
+GARCH + Vol-Gated Mom,naive_iid,98,-1.4491,0.57
+GARCH + Vol-Gated Mom,naive_iid,99,-2.9672,0.97
+GARCH + Vol-Gated Mom,naive_iid,100,-1.2987,0.26
+GARCH + Vol-Gated Mom,naive_iid,101,-1.27,0.126
+GARCH + Vol-Gated Mom,naive_iid,102,-2.1428,0.238
+GARCH + Vol-Gated Mom,naive_iid,103,-1.8593,0.354
+GARCH + Vol-Gated Mom,naive_iid,104,-2.953,0.97
+GARCH + Vol-Gated Mom,naive_iid,105,-3.4611,0.99
+GARCH + Vol-Gated Mom,naive_iid,106,-2.43,0.742
+GARCH + Vol-Gated Mom,naive_iid,107,-1.5449,0.528
+GARCH + Vol-Gated Mom,naive_iid,108,-4.1429,0.972
+GARCH + Vol-Gated Mom,naive_iid,109,-2.0941,0.478
+GARCH + Vol-Gated Mom,naive_iid,110,-4.5778,0.974
+GARCH + Vol-Gated Mom,naive_iid,111,-2.7821,0.942
+GARCH + Vol-Gated Mom,naive_iid,112,-3.2667,0.834
+GARCH + Vol-Gated Mom,naive_iid,113,-0.9703,0.222
+GARCH + Vol-Gated Mom,naive_iid,114,-2.7515,0.56
+GARCH + Vol-Gated Mom,naive_iid,115,-2.8228,0.958
+GARCH + Vol-Gated Mom,naive_iid,116,-0.6544,0.094
+GARCH + Vol-Gated Mom,naive_iid,117,-2.523,0.716
+GARCH + Vol-Gated Mom,naive_iid,118,-4.249,0.926
+GARCH + Vol-Gated Mom,naive_iid,119,-2.1399,0.702
+GARCH + Vol-Gated Mom,naive_iid,120,-4.4605,0.89
+GARCH + Vol-Gated Mom,naive_iid,121,-4.1576,0.968
+GARCH + Vol-Gated Mom,naive_iid,122,-3.4903,0.728
+GARCH + Vol-Gated Mom,naive_iid,123,-2.6729,0.426
+GARCH + Vol-Gated Mom,naive_iid,124,-0.8725,0.034
+GARCH + Vol-Gated Mom,naive_iid,125,-1.2539,0.784
+GARCH + Vol-Gated Mom,naive_iid,126,0.6359,0.046
+GARCH + Vol-Gated Mom,naive_iid,127,-2.6781,0.962
+GARCH + Vol-Gated Mom,naive_iid,128,-0.1985,0.032
+GARCH + Vol-Gated Mom,naive_iid,129,-2.0327,0.676
+GARCH + Vol-Gated Mom,naive_iid,130,-3.9697,0.824
+GARCH + Vol-Gated Mom,naive_iid,131,-2.4823,0.708
+GARCH + Vol-Gated Mom,naive_iid,132,-3.0022,0.77
+GARCH + Vol-Gated Mom,naive_iid,133,-4.7122,0.986
+GARCH + Vol-Gated Mom,naive_iid,134,-1.8961,0.86
+GARCH + Vol-Gated Mom,naive_iid,135,-3.6828,0.896
+GARCH + Vol-Gated Mom,naive_iid,136,-2.8864,0.826
+GARCH + Vol-Gated Mom,naive_iid,137,-3.5145,0.832
+GARCH + Vol-Gated Mom,naive_iid,138,-3.6026,0.926
+GARCH + Vol-Gated Mom,naive_iid,139,-4.7069,0.994
+GARCH + Vol-Gated Mom,naive_iid,140,-3.3692,0.816
+GARCH + Vol-Gated Mom,naive_iid,141,-3.327,0.92
+GARCH + Vol-Gated Mom,naive_iid,142,-1.4141,0.482
+GARCH + Vol-Gated Mom,naive_iid,143,-1.1489,0.13
+GARCH + Vol-Gated Mom,naive_iid,144,-2.7897,0.454
+GARCH + Vol-Gated Mom,naive_iid,145,-1.5275,0.186
+GARCH + Vol-Gated Mom,naive_iid,146,-0.9787,0.86
+GARCH + Vol-Gated Mom,naive_iid,147,-4.9571,0.998
+GARCH + Vol-Gated Mom,naive_iid,148,-2.0042,0.348
+GARCH + Vol-Gated Mom,naive_iid,149,-1.8766,0.758
+GARCH + Vol-Gated Mom,naive_iid,150,-4.5203,0.852
+GARCH + Vol-Gated Mom,naive_iid,151,-4.8939,0.934
+GARCH + Vol-Gated Mom,naive_iid,152,-1.1606,0.8
+GARCH + Vol-Gated Mom,naive_iid,153,-1.5766,0.752
+GARCH + Vol-Gated Mom,naive_iid,154,-1.926,0.902
+GARCH + Vol-Gated Mom,naive_iid,155,-3.7929,0.862
+GARCH + Vol-Gated Mom,naive_iid,156,-3.1837,0.904
+GARCH + Vol-Gated Mom,naive_iid,157,-4.4148,1.0
+GARCH + Vol-Gated Mom,naive_iid,158,-3.8094,0.95
+GARCH + Vol-Gated Mom,naive_iid,159,-1.9676,0.4
+GARCH + Vol-Gated Mom,naive_iid,160,-2.1913,0.548
+GARCH + Vol-Gated Mom,naive_iid,161,-3.5095,0.666
+GARCH + Vol-Gated Mom,naive_iid,162,-3.4578,0.658
+GARCH + Vol-Gated Mom,naive_iid,163,-6.109,1.0
+GARCH + Vol-Gated Mom,naive_iid,164,-1.9489,0.862
+GARCH + Vol-Gated Mom,naive_iid,165,-2.4588,0.234
+GARCH + Vol-Gated Mom,naive_iid,166,-0.8188,0.61
+GARCH + Vol-Gated Mom,naive_iid,167,-3.3671,0.658
+GARCH + Vol-Gated Mom,naive_iid,168,-4.8831,0.916
+GARCH + Vol-Gated Mom,naive_iid,169,-0.6157,0.208
+GARCH + Vol-Gated Mom,naive_iid,170,-4.0173,0.96
+GARCH + Vol-Gated Mom,naive_iid,171,-1.0288,0.126
+GARCH + Vol-Gated Mom,naive_iid,172,-3.7934,0.922
+GARCH + Vol-Gated Mom,naive_iid,173,-2.7217,0.878
+GARCH + Vol-Gated Mom,naive_iid,174,-2.3722,0.818
+GARCH + Vol-Gated Mom,naive_iid,175,-3.9259,0.904
+GARCH + Vol-Gated Mom,naive_iid,176,-2.0769,0.712
+GARCH + Vol-Gated Mom,naive_iid,177,-3.4908,0.986
+GARCH + Vol-Gated Mom,naive_iid,178,-1.7078,0.14
+GARCH + Vol-Gated Mom,naive_iid,179,-2.6191,0.98
+GARCH + Vol-Gated Mom,naive_iid,180,-2.1511,0.75
+GARCH + Vol-Gated Mom,naive_iid,181,-6.6403,0.98
+GARCH + Vol-Gated Mom,naive_iid,182,-4.6149,0.876
+GARCH + Vol-Gated Mom,naive_iid,183,-1.8735,0.756
+GARCH + Vol-Gated Mom,naive_iid,184,-3.1559,0.872
+GARCH + Vol-Gated Mom,naive_iid,185,-0.7334,0.274
+GARCH + Vol-Gated Mom,naive_iid,186,-1.0363,0.774
+GARCH + Vol-Gated Mom,naive_iid,187,-0.5037,0.25
+GARCH + Vol-Gated Mom,naive_iid,188,-5.6981,0.998
+GARCH + Vol-Gated Mom,naive_iid,189,-3.4327,0.94
+GARCH + Vol-Gated Mom,naive_iid,190,-3.6553,0.792
+GARCH + Vol-Gated Mom,naive_iid,191,-2.1788,0.784
+GARCH + Vol-Gated Mom,naive_iid,192,-3.627,0.98
+GARCH + Vol-Gated Mom,naive_iid,193,-2.0768,0.656
+GARCH + Vol-Gated Mom,naive_iid,194,-1.4394,0.712
+GARCH + Vol-Gated Mom,naive_iid,195,-2.1915,0.886
+GARCH + Vol-Gated Mom,naive_iid,196,-5.1985,1.0
+GARCH + Vol-Gated Mom,naive_iid,197,-3.3358,0.908
+GARCH + Vol-Gated Mom,naive_iid,198,-2.7205,0.638
+GARCH + Vol-Gated Mom,naive_iid,199,-1.973,0.598
+GARCH + Vol-Gated Mom,block7d_hour,0,-2.5119,0.634
+GARCH + Vol-Gated Mom,block7d_hour,1,-1.9172,0.35
+GARCH + Vol-Gated Mom,block7d_hour,2,-0.9186,0.144
+GARCH + Vol-Gated Mom,block7d_hour,3,-1.9899,0.41
+GARCH + Vol-Gated Mom,block7d_hour,4,-0.858,0.076
+GARCH + Vol-Gated Mom,block7d_hour,5,-0.1933,0.58
+GARCH + Vol-Gated Mom,block7d_hour,6,-1.6967,0.73
+GARCH + Vol-Gated Mom,block7d_hour,7,-0.0657,0.042
+GARCH + Vol-Gated Mom,block7d_hour,8,-5.4169,0.962
+GARCH + Vol-Gated Mom,block7d_hour,9,-3.7864,0.928
+GARCH + Vol-Gated Mom,block7d_hour,10,-2.9463,0.396
+GARCH + Vol-Gated Mom,block7d_hour,11,-2.0063,0.402
+GARCH + Vol-Gated Mom,block7d_hour,12,-4.0704,0.658
+GARCH + Vol-Gated Mom,block7d_hour,13,-1.3009,0.07
+GARCH + Vol-Gated Mom,block7d_hour,14,-2.7023,0.798
+GARCH + Vol-Gated Mom,block7d_hour,15,-1.9937,0.674
+GARCH + Vol-Gated Mom,block7d_hour,16,-0.711,0.12
+GARCH + Vol-Gated Mom,block7d_hour,17,-1.8608,0.6
+GARCH + Vol-Gated Mom,block7d_hour,18,-0.4532,0.032
+GARCH + Vol-Gated Mom,block7d_hour,19,-3.7654,0.898
+GARCH + Vol-Gated Mom,block7d_hour,20,-1.997,0.644
+GARCH + Vol-Gated Mom,block7d_hour,21,-3.4766,0.84
+GARCH + Vol-Gated Mom,block7d_hour,22,-2.389,0.492
+GARCH + Vol-Gated Mom,block7d_hour,23,-4.0024,0.446
+GARCH + Vol-Gated Mom,block7d_hour,24,-2.8134,0.862
+GARCH + Vol-Gated Mom,block7d_hour,25,-2.1392,0.198
+GARCH + Vol-Gated Mom,block7d_hour,26,-3.8192,0.824
+GARCH + Vol-Gated Mom,block7d_hour,27,-1.693,0.388
+GARCH + Vol-Gated Mom,block7d_hour,28,-4.2936,0.568
+GARCH + Vol-Gated Mom,block7d_hour,29,-4.1128,0.85
+GARCH + Vol-Gated Mom,block7d_hour,30,-0.5829,0.374
+GARCH + Vol-Gated Mom,block7d_hour,31,-1.7985,0.242
+GARCH + Vol-Gated Mom,block7d_hour,32,-1.4374,0.688
+GARCH + Vol-Gated Mom,block7d_hour,33,-0.1535,0.578
+GARCH + Vol-Gated Mom,block7d_hour,34,-4.0902,0.828
+GARCH + Vol-Gated Mom,block7d_hour,35,-2.5994,0.346
+GARCH + Vol-Gated Mom,block7d_hour,36,-0.4453,0.266
+GARCH + Vol-Gated Mom,block7d_hour,37,-5.3393,1.0
+GARCH + Vol-Gated Mom,block7d_hour,38,-3.2578,0.876
+GARCH + Vol-Gated Mom,block7d_hour,39,-1.7773,0.134
+GARCH + Vol-Gated Mom,block7d_hour,40,-1.9271,0.184
+GARCH + Vol-Gated Mom,block7d_hour,41,-3.1055,0.518
+GARCH + Vol-Gated Mom,block7d_hour,42,-2.6588,0.544
+GARCH + Vol-Gated Mom,block7d_hour,43,-3.8718,0.9
+GARCH + Vol-Gated Mom,block7d_hour,44,-3.0241,0.398
+GARCH + Vol-Gated Mom,block7d_hour,45,-2.5013,0.594
+GARCH + Vol-Gated Mom,block7d_hour,46,-1.48,0.33
+GARCH + Vol-Gated Mom,block7d_hour,47,-2.3444,0.656
+GARCH + Vol-Gated Mom,block7d_hour,48,-2.2123,0.412
+GARCH + Vol-Gated Mom,block7d_hour,49,-0.248,0.068
+GARCH + Vol-Gated Mom,block7d_hour,50,-1.0868,0.786
+GARCH + Vol-Gated Mom,block7d_hour,51,-4.3457,0.806
+GARCH + Vol-Gated Mom,block7d_hour,52,-5.4921,0.932
+GARCH + Vol-Gated Mom,block7d_hour,53,-4.8857,1.0
+GARCH + Vol-Gated Mom,block7d_hour,54,-3.7686,0.69
+GARCH + Vol-Gated Mom,block7d_hour,55,-1.115,0.022
+GARCH + Vol-Gated Mom,block7d_hour,56,0.2983,0.092
+GARCH + Vol-Gated Mom,block7d_hour,57,-2.0757,0.486
+GARCH + Vol-Gated Mom,block7d_hour,58,-3.1888,0.916
+GARCH + Vol-Gated Mom,block7d_hour,59,-3.9093,0.934
+GARCH + Vol-Gated Mom,block7d_hour,60,-2.6789,0.188
+GARCH + Vol-Gated Mom,block7d_hour,61,-2.6205,0.42
+GARCH + Vol-Gated Mom,block7d_hour,62,-4.3764,0.962
+GARCH + Vol-Gated Mom,block7d_hour,63,-2.2284,0.306
+GARCH + Vol-Gated Mom,block7d_hour,64,-2.9044,0.812
+GARCH + Vol-Gated Mom,block7d_hour,65,1.075,0.088
+GARCH + Vol-Gated Mom,block7d_hour,66,-4.1727,0.894
+GARCH + Vol-Gated Mom,block7d_hour,67,-0.4156,0.348
+GARCH + Vol-Gated Mom,block7d_hour,68,-1.9973,0.126
+GARCH + Vol-Gated Mom,block7d_hour,69,-4.8337,0.904
+GARCH + Vol-Gated Mom,block7d_hour,70,-2.5642,0.712
+GARCH + Vol-Gated Mom,block7d_hour,71,-3.7676,0.586
+GARCH + Vol-Gated Mom,block7d_hour,72,-1.864,0.148
+GARCH + Vol-Gated Mom,block7d_hour,73,-2.8232,0.424
+GARCH + Vol-Gated Mom,block7d_hour,74,-1.8292,0.702
+GARCH + Vol-Gated Mom,block7d_hour,75,-1.1729,0.346
+GARCH + Vol-Gated Mom,block7d_hour,76,-3.216,0.526
+GARCH + Vol-Gated Mom,block7d_hour,77,-4.3591,0.868
+GARCH + Vol-Gated Mom,block7d_hour,78,-5.3336,0.996
+GARCH + Vol-Gated Mom,block7d_hour,79,-0.3174,0.212
+GARCH + Vol-Gated Mom,block7d_hour,80,-2.1816,0.228
+GARCH + Vol-Gated Mom,block7d_hour,81,-2.2589,0.354
+GARCH + Vol-Gated Mom,block7d_hour,82,-3.0611,0.93
+GARCH + Vol-Gated Mom,block7d_hour,83,-3.2364,0.83
+GARCH + Vol-Gated Mom,block7d_hour,84,-3.3802,0.47
+GARCH + Vol-Gated Mom,block7d_hour,85,-3.3592,0.756
+GARCH + Vol-Gated Mom,block7d_hour,86,-4.9754,1.0
+GARCH + Vol-Gated Mom,block7d_hour,87,-3.1587,0.668
+GARCH + Vol-Gated Mom,block7d_hour,88,-3.3487,0.766
+GARCH + Vol-Gated Mom,block7d_hour,89,-4.9546,0.918
+GARCH + Vol-Gated Mom,block7d_hour,90,-4.155,0.726
+GARCH + Vol-Gated Mom,block7d_hour,91,-0.5682,0.504
+GARCH + Vol-Gated Mom,block7d_hour,92,-2.769,0.472
+GARCH + Vol-Gated Mom,block7d_hour,93,-2.7539,0.064
+GARCH + Vol-Gated Mom,block7d_hour,94,0.9395,0.038
+GARCH + Vol-Gated Mom,block7d_hour,95,-1.3028,0.166
+GARCH + Vol-Gated Mom,block7d_hour,96,0.4446,0.11
+GARCH + Vol-Gated Mom,block7d_hour,97,-0.1064,0.292
+GARCH + Vol-Gated Mom,block7d_hour,98,-1.4491,0.518
+GARCH + Vol-Gated Mom,block7d_hour,99,-2.9672,0.912
+GARCH + Vol-Gated Mom,block7d_hour,100,-1.2987,0.158
+GARCH + Vol-Gated Mom,block7d_hour,101,-1.27,0.2
+GARCH + Vol-Gated Mom,block7d_hour,102,-2.1428,0.26
+GARCH + Vol-Gated Mom,block7d_hour,103,-1.8593,0.134
+GARCH + Vol-Gated Mom,block7d_hour,104,-2.953,0.958
+GARCH + Vol-Gated Mom,block7d_hour,105,-3.4611,0.942
+GARCH + Vol-Gated Mom,block7d_hour,106,-2.43,0.61
+GARCH + Vol-Gated Mom,block7d_hour,107,-1.5449,0.38
+GARCH + Vol-Gated Mom,block7d_hour,108,-4.1429,0.962
+GARCH + Vol-Gated Mom,block7d_hour,109,-2.0941,0.342
+GARCH + Vol-Gated Mom,block7d_hour,110,-4.5778,0.88
+GARCH + Vol-Gated Mom,block7d_hour,111,-2.7821,0.502
+GARCH + Vol-Gated Mom,block7d_hour,112,-3.2667,0.802
+GARCH + Vol-Gated Mom,block7d_hour,113,-0.9703,0.224
+GARCH + Vol-Gated Mom,block7d_hour,114,-2.7515,0.398
+GARCH + Vol-Gated Mom,block7d_hour,115,-2.8228,0.822
+GARCH + Vol-Gated Mom,block7d_hour,116,-0.6544,0.174
+GARCH + Vol-Gated Mom,block7d_hour,117,-2.523,0.38
+GARCH + Vol-Gated Mom,block7d_hour,118,-4.249,0.766
+GARCH + Vol-Gated Mom,block7d_hour,119,-2.1399,0.564
+GARCH + Vol-Gated Mom,block7d_hour,120,-4.4605,0.908
+GARCH + Vol-Gated Mom,block7d_hour,121,-4.1576,0.964
+GARCH + Vol-Gated Mom,block7d_hour,122,-3.4903,0.454
+GARCH + Vol-Gated Mom,block7d_hour,123,-2.6729,0.288
+GARCH + Vol-Gated Mom,block7d_hour,124,-0.8725,0.05
+GARCH + Vol-Gated Mom,block7d_hour,125,-1.2539,0.898
+GARCH + Vol-Gated Mom,block7d_hour,126,0.6359,0.074
+GARCH + Vol-Gated Mom,block7d_hour,127,-2.6781,0.952
+GARCH + Vol-Gated Mom,block7d_hour,128,-0.1985,0.114
+GARCH + Vol-Gated Mom,block7d_hour,129,-2.0327,0.694
+GARCH + Vol-Gated Mom,block7d_hour,130,-3.9697,0.71
+GARCH + Vol-Gated Mom,block7d_hour,131,-2.4823,0.646
+GARCH + Vol-Gated Mom,block7d_hour,132,-3.0022,0.884
+GARCH + Vol-Gated Mom,block7d_hour,133,-4.7122,0.938
+GARCH + Vol-Gated Mom,block7d_hour,134,-1.8961,0.886
+GARCH + Vol-Gated Mom,block7d_hour,135,-3.6828,0.746
+GARCH + Vol-Gated Mom,block7d_hour,136,-2.8864,0.616
+GARCH + Vol-Gated Mom,block7d_hour,137,-3.5145,0.542
+GARCH + Vol-Gated Mom,block7d_hour,138,-3.6026,0.746
+GARCH + Vol-Gated Mom,block7d_hour,139,-4.7069,0.902
+GARCH + Vol-Gated Mom,block7d_hour,140,-3.3692,0.77
+GARCH + Vol-Gated Mom,block7d_hour,141,-3.327,0.784
+GARCH + Vol-Gated Mom,block7d_hour,142,-1.4141,0.532
+GARCH + Vol-Gated Mom,block7d_hour,143,-1.1489,0.068
+GARCH + Vol-Gated Mom,block7d_hour,144,-2.7897,0.14
+GARCH + Vol-Gated Mom,block7d_hour,145,-1.5275,0.256
+GARCH + Vol-Gated Mom,block7d_hour,146,-0.9787,0.542
+GARCH + Vol-Gated Mom,block7d_hour,147,-4.9571,0.95
+GARCH + Vol-Gated Mom,block7d_hour,148,-2.0042,0.738
+GARCH + Vol-Gated Mom,block7d_hour,149,-1.8766,0.922
+GARCH + Vol-Gated Mom,block7d_hour,150,-4.5203,0.786
+GARCH + Vol-Gated Mom,block7d_hour,151,-4.8939,0.864
+GARCH + Vol-Gated Mom,block7d_hour,152,-1.1606,0.792
+GARCH + Vol-Gated Mom,block7d_hour,153,-1.5766,0.632
+GARCH + Vol-Gated Mom,block7d_hour,154,-1.926,0.942
+GARCH + Vol-Gated Mom,block7d_hour,155,-3.7929,0.89
+GARCH + Vol-Gated Mom,block7d_hour,156,-3.1837,0.748
+GARCH + Vol-Gated Mom,block7d_hour,157,-4.4148,1.0
+GARCH + Vol-Gated Mom,block7d_hour,158,-3.8094,0.834
+GARCH + Vol-Gated Mom,block7d_hour,159,-1.9676,0.24
+GARCH + Vol-Gated Mom,block7d_hour,160,-2.1913,0.154
+GARCH + Vol-Gated Mom,block7d_hour,161,-3.5095,0.518
+GARCH + Vol-Gated Mom,block7d_hour,162,-3.4578,0.56
+GARCH + Vol-Gated Mom,block7d_hour,163,-6.109,0.996
+GARCH + Vol-Gated Mom,block7d_hour,164,-1.9489,0.084
+GARCH + Vol-Gated Mom,block7d_hour,165,-2.4588,0.514
+GARCH + Vol-Gated Mom,block7d_hour,166,-0.8188,0.332
+GARCH + Vol-Gated Mom,block7d_hour,167,-3.3671,0.632
+GARCH + Vol-Gated Mom,block7d_hour,168,-4.8831,0.912
+GARCH + Vol-Gated Mom,block7d_hour,169,-0.6157,0.386
+GARCH + Vol-Gated Mom,block7d_hour,170,-4.0173,0.752
+GARCH + Vol-Gated Mom,block7d_hour,171,-1.0288,0.52
+GARCH + Vol-Gated Mom,block7d_hour,172,-3.7934,0.882
+GARCH + Vol-Gated Mom,block7d_hour,173,-2.7217,0.66
+GARCH + Vol-Gated Mom,block7d_hour,174,-2.3722,0.556
+GARCH + Vol-Gated Mom,block7d_hour,175,-3.9259,0.936
+GARCH + Vol-Gated Mom,block7d_hour,176,-2.0769,0.704
+GARCH + Vol-Gated Mom,block7d_hour,177,-3.4908,0.984
+GARCH + Vol-Gated Mom,block7d_hour,178,-1.7078,0.076
+GARCH + Vol-Gated Mom,block7d_hour,179,-2.6191,0.984
+GARCH + Vol-Gated Mom,block7d_hour,180,-2.1511,0.626
+GARCH + Vol-Gated Mom,block7d_hour,181,-6.6403,0.956
+GARCH + Vol-Gated Mom,block7d_hour,182,-4.6149,0.728
+GARCH + Vol-Gated Mom,block7d_hour,183,-1.8735,0.608
+GARCH + Vol-Gated Mom,block7d_hour,184,-3.1559,0.918
+GARCH + Vol-Gated Mom,block7d_hour,185,-0.7334,0.598
+GARCH + Vol-Gated Mom,block7d_hour,186,-1.0363,0.722
+GARCH + Vol-Gated Mom,block7d_hour,187,-0.5037,0.178
+GARCH + Vol-Gated Mom,block7d_hour,188,-5.6981,0.998
+GARCH + Vol-Gated Mom,block7d_hour,189,-3.4327,0.886
+GARCH + Vol-Gated Mom,block7d_hour,190,-3.6553,0.574
+GARCH + Vol-Gated Mom,block7d_hour,191,-2.1788,0.456
+GARCH + Vol-Gated Mom,block7d_hour,192,-3.627,0.512
+GARCH + Vol-Gated Mom,block7d_hour,193,-2.0768,0.646
+GARCH + Vol-Gated Mom,block7d_hour,194,-1.4394,0.656
+GARCH + Vol-Gated Mom,block7d_hour,195,-2.1915,0.816
+GARCH + Vol-Gated Mom,block7d_hour,196,-5.1985,0.948
+GARCH + Vol-Gated Mom,block7d_hour,197,-3.3358,0.466
+GARCH + Vol-Gated Mom,block7d_hour,198,-2.7205,0.768
+GARCH + Vol-Gated Mom,block7d_hour,199,-1.973,0.572
+Regime-Vol + Low-Vol Timing,naive_iid,0,-1.1567,0.85
+Regime-Vol + Low-Vol Timing,naive_iid,1,-0.7005,0.782
+Regime-Vol + Low-Vol Timing,naive_iid,2,-0.6841,0.816
+Regime-Vol + Low-Vol Timing,naive_iid,3,0.2958,0.416
+Regime-Vol + Low-Vol Timing,naive_iid,4,-1.6071,0.962
+Regime-Vol + Low-Vol Timing,naive_iid,5,1.6448,0.076
+Regime-Vol + Low-Vol Timing,naive_iid,6,-0.7451,0.81
+Regime-Vol + Low-Vol Timing,naive_iid,7,1.7852,0.094
+Regime-Vol + Low-Vol Timing,naive_iid,8,-0.3583,0.81
+Regime-Vol + Low-Vol Timing,naive_iid,9,0.945,0.424
+Regime-Vol + Low-Vol Timing,naive_iid,10,0.5729,0.362
+Regime-Vol + Low-Vol Timing,naive_iid,11,0.3421,0.4
+Regime-Vol + Low-Vol Timing,naive_iid,12,0.21,0.438
+Regime-Vol + Low-Vol Timing,naive_iid,13,-1.4341,0.858
+Regime-Vol + Low-Vol Timing,naive_iid,14,0.0382,0.456
+Regime-Vol + Low-Vol Timing,naive_iid,15,1.225,0.384
+Regime-Vol + Low-Vol Timing,naive_iid,16,-0.9449,0.852
+Regime-Vol + Low-Vol Timing,naive_iid,17,0.5424,0.42
+Regime-Vol + Low-Vol Timing,naive_iid,18,1.2547,0.286
+Regime-Vol + Low-Vol Timing,naive_iid,19,0.5702,0.434
+Regime-Vol + Low-Vol Timing,naive_iid,20,1.9106,0.102
+Regime-Vol + Low-Vol Timing,naive_iid,21,-1.9236,0.996
+Regime-Vol + Low-Vol Timing,naive_iid,22,-1.3408,0.856
+Regime-Vol + Low-Vol Timing,naive_iid,23,0.8977,0.414
+Regime-Vol + Low-Vol Timing,naive_iid,24,-1.0429,0.85
+Regime-Vol + Low-Vol Timing,naive_iid,25,-0.9286,0.82
+Regime-Vol + Low-Vol Timing,naive_iid,26,1.2988,0.306
+Regime-Vol + Low-Vol Timing,naive_iid,27,0.0574,0.43
+Regime-Vol + Low-Vol Timing,naive_iid,28,2.5207,0.012
+Regime-Vol + Low-Vol Timing,naive_iid,29,0.4775,0.382
+Regime-Vol + Low-Vol Timing,naive_iid,30,1.5155,0.144
+Regime-Vol + Low-Vol Timing,naive_iid,31,1.1842,0.378
+Regime-Vol + Low-Vol Timing,naive_iid,32,-0.6477,0.834
+Regime-Vol + Low-Vol Timing,naive_iid,33,0.4236,0.414
+Regime-Vol + Low-Vol Timing,naive_iid,34,0.0489,0.44
+Regime-Vol + Low-Vol Timing,naive_iid,35,0.3143,0.44
+Regime-Vol + Low-Vol Timing,naive_iid,36,-0.0902,0.798
+Regime-Vol + Low-Vol Timing,naive_iid,37,0.8311,0.422
+Regime-Vol + Low-Vol Timing,naive_iid,38,-0.891,0.834
+Regime-Vol + Low-Vol Timing,naive_iid,39,-0.9552,0.822
+Regime-Vol + Low-Vol Timing,naive_iid,40,-0.0978,0.796
+Regime-Vol + Low-Vol Timing,naive_iid,41,2.0209,0.064
+Regime-Vol + Low-Vol Timing,naive_iid,42,1.4179,0.278
+Regime-Vol + Low-Vol Timing,naive_iid,43,1.8896,0.098
+Regime-Vol + Low-Vol Timing,naive_iid,44,0.1046,0.436
+Regime-Vol + Low-Vol Timing,naive_iid,45,0.9288,0.384
+Regime-Vol + Low-Vol Timing,naive_iid,46,0.8961,0.392
+Regime-Vol + Low-Vol Timing,naive_iid,47,1.8911,0.088
+Regime-Vol + Low-Vol Timing,naive_iid,48,-0.1467,0.772
+Regime-Vol + Low-Vol Timing,naive_iid,49,-0.7168,0.81
+Regime-Vol + Low-Vol Timing,naive_iid,50,-2.2983,0.998
+Regime-Vol + Low-Vol Timing,naive_iid,51,-0.1923,0.838
+Regime-Vol + Low-Vol Timing,naive_iid,52,-0.1629,0.768
+Regime-Vol + Low-Vol Timing,naive_iid,53,0.668,0.432
+Regime-Vol + Low-Vol Timing,naive_iid,54,-0.652,0.774
+Regime-Vol + Low-Vol Timing,naive_iid,55,1.4829,0.168
+Regime-Vol + Low-Vol Timing,naive_iid,56,1.5644,0.148
+Regime-Vol + Low-Vol Timing,naive_iid,57,0.1466,0.43
+Regime-Vol + Low-Vol Timing,naive_iid,58,0.6124,0.444
+Regime-Vol + Low-Vol Timing,naive_iid,59,1.3749,0.34
+Regime-Vol + Low-Vol Timing,naive_iid,60,0.5348,0.418
+Regime-Vol + Low-Vol Timing,naive_iid,61,-1.0191,0.82
+Regime-Vol + Low-Vol Timing,naive_iid,62,-0.1225,0.804
+Regime-Vol + Low-Vol Timing,naive_iid,63,1.499,0.152
+Regime-Vol + Low-Vol Timing,naive_iid,64,0.2034,0.412
+Regime-Vol + Low-Vol Timing,naive_iid,65,-1.8903,1.0
+Regime-Vol + Low-Vol Timing,naive_iid,66,1.0755,0.424
+Regime-Vol + Low-Vol Timing,naive_iid,67,1.1731,0.352
+Regime-Vol + Low-Vol Timing,naive_iid,68,0.9273,0.4
+Regime-Vol + Low-Vol Timing,naive_iid,69,-1.4329,0.844
+Regime-Vol + Low-Vol Timing,naive_iid,70,-0.0955,0.762
+Regime-Vol + Low-Vol Timing,naive_iid,71,3.2911,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,72,0.6623,0.382
+Regime-Vol + Low-Vol Timing,naive_iid,73,-0.4563,0.82
+Regime-Vol + Low-Vol Timing,naive_iid,74,-1.2247,0.884
+Regime-Vol + Low-Vol Timing,naive_iid,75,-0.2976,0.81
+Regime-Vol + Low-Vol Timing,naive_iid,76,1.0663,0.382
+Regime-Vol + Low-Vol Timing,naive_iid,77,-0.3249,0.812
+Regime-Vol + Low-Vol Timing,naive_iid,78,-0.5073,0.796
+Regime-Vol + Low-Vol Timing,naive_iid,79,-0.2625,0.792
+Regime-Vol + Low-Vol Timing,naive_iid,80,-2.1018,1.0
+Regime-Vol + Low-Vol Timing,naive_iid,81,1.5923,0.15
+Regime-Vol + Low-Vol Timing,naive_iid,82,1.6951,0.12
+Regime-Vol + Low-Vol Timing,naive_iid,83,1.8549,0.082
+Regime-Vol + Low-Vol Timing,naive_iid,84,2.5207,0.016
+Regime-Vol + Low-Vol Timing,naive_iid,85,1.9448,0.05
+Regime-Vol + Low-Vol Timing,naive_iid,86,-0.2293,0.834
+Regime-Vol + Low-Vol Timing,naive_iid,87,1.0815,0.368
+Regime-Vol + Low-Vol Timing,naive_iid,88,3.7828,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,89,0.5424,0.4
+Regime-Vol + Low-Vol Timing,naive_iid,90,-0.1925,0.806
+Regime-Vol + Low-Vol Timing,naive_iid,91,-1.089,0.816
+Regime-Vol + Low-Vol Timing,naive_iid,92,1.0698,0.376
+Regime-Vol + Low-Vol Timing,naive_iid,93,-1.1025,0.844
+Regime-Vol + Low-Vol Timing,naive_iid,94,0.7495,0.364
+Regime-Vol + Low-Vol Timing,naive_iid,95,3.5057,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,96,2.0653,0.034
+Regime-Vol + Low-Vol Timing,naive_iid,97,0.9609,0.398
+Regime-Vol + Low-Vol Timing,naive_iid,98,0.035,0.43
+Regime-Vol + Low-Vol Timing,naive_iid,99,-0.9286,0.798
+Regime-Vol + Low-Vol Timing,naive_iid,100,-2.4852,1.0
+Regime-Vol + Low-Vol Timing,naive_iid,101,0.6679,0.412
+Regime-Vol + Low-Vol Timing,naive_iid,102,-0.2673,0.796
+Regime-Vol + Low-Vol Timing,naive_iid,103,1.0826,0.376
+Regime-Vol + Low-Vol Timing,naive_iid,104,1.0023,0.374
+Regime-Vol + Low-Vol Timing,naive_iid,105,0.2933,0.412
+Regime-Vol + Low-Vol Timing,naive_iid,106,-0.0573,0.8
+Regime-Vol + Low-Vol Timing,naive_iid,107,2.6081,0.008
+Regime-Vol + Low-Vol Timing,naive_iid,108,2.2655,0.02
+Regime-Vol + Low-Vol Timing,naive_iid,109,1.059,0.362
+Regime-Vol + Low-Vol Timing,naive_iid,110,-0.2673,0.822
+Regime-Vol + Low-Vol Timing,naive_iid,111,3.7163,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,112,-0.6873,0.788
+Regime-Vol + Low-Vol Timing,naive_iid,113,0.8213,0.352
+Regime-Vol + Low-Vol Timing,naive_iid,114,3.0283,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,115,0.385,0.43
+Regime-Vol + Low-Vol Timing,naive_iid,116,0.0955,0.426
+Regime-Vol + Low-Vol Timing,naive_iid,117,0.6108,0.42
+Regime-Vol + Low-Vol Timing,naive_iid,118,0.8049,0.384
+Regime-Vol + Low-Vol Timing,naive_iid,119,0.8224,0.384
+Regime-Vol + Low-Vol Timing,naive_iid,120,-0.8802,0.818
+Regime-Vol + Low-Vol Timing,naive_iid,121,1.5045,0.156
+Regime-Vol + Low-Vol Timing,naive_iid,122,0.9972,0.392
+Regime-Vol + Low-Vol Timing,naive_iid,123,0.9622,0.382
+Regime-Vol + Low-Vol Timing,naive_iid,124,0.191,0.38
+Regime-Vol + Low-Vol Timing,naive_iid,125,0.4074,0.424
+Regime-Vol + Low-Vol Timing,naive_iid,126,-0.1141,0.788
+Regime-Vol + Low-Vol Timing,naive_iid,127,-1.0753,0.836
+Regime-Vol + Low-Vol Timing,naive_iid,128,1.8727,0.098
+Regime-Vol + Low-Vol Timing,naive_iid,129,-0.1051,0.806
+Regime-Vol + Low-Vol Timing,naive_iid,130,0.07,0.446
+Regime-Vol + Low-Vol Timing,naive_iid,131,0.1528,0.45
+Regime-Vol + Low-Vol Timing,naive_iid,132,1.7852,0.1
+Regime-Vol + Low-Vol Timing,naive_iid,133,-0.5247,0.798
+Regime-Vol + Low-Vol Timing,naive_iid,134,0.191,0.396
+Regime-Vol + Low-Vol Timing,naive_iid,135,0.2281,0.43
+Regime-Vol + Low-Vol Timing,naive_iid,136,-0.3748,0.788
+Regime-Vol + Low-Vol Timing,naive_iid,137,-2.8094,1.0
+Regime-Vol + Low-Vol Timing,naive_iid,138,3.186,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,139,1.5557,0.166
+Regime-Vol + Low-Vol Timing,naive_iid,140,0.1528,0.39
+Regime-Vol + Low-Vol Timing,naive_iid,141,0.7522,0.398
+Regime-Vol + Low-Vol Timing,naive_iid,142,-0.847,0.79
+Regime-Vol + Low-Vol Timing,naive_iid,143,-0.0814,0.77
+Regime-Vol + Low-Vol Timing,naive_iid,144,0.6124,0.35
+Regime-Vol + Low-Vol Timing,naive_iid,145,2.2409,0.042
+Regime-Vol + Low-Vol Timing,naive_iid,146,-1.2599,0.84
+Regime-Vol + Low-Vol Timing,naive_iid,147,0.5923,0.418
+Regime-Vol + Low-Vol Timing,naive_iid,148,3.0058,0.004
+Regime-Vol + Low-Vol Timing,naive_iid,149,-1.0148,0.812
+Regime-Vol + Low-Vol Timing,naive_iid,150,1.2248,0.384
+Regime-Vol + Low-Vol Timing,naive_iid,151,-1.7578,0.992
+Regime-Vol + Low-Vol Timing,naive_iid,152,1.6052,0.094
+Regime-Vol + Low-Vol Timing,naive_iid,153,-0.2974,0.792
+Regime-Vol + Low-Vol Timing,naive_iid,154,0.4012,0.362
+Regime-Vol + Low-Vol Timing,naive_iid,155,-0.7333,0.802
+Regime-Vol + Low-Vol Timing,naive_iid,156,1.225,0.39
+Regime-Vol + Low-Vol Timing,naive_iid,157,0.9853,0.37
+Regime-Vol + Low-Vol Timing,naive_iid,158,-1.1275,0.82
+Regime-Vol + Low-Vol Timing,naive_iid,159,-0.4073,0.794
+Regime-Vol + Low-Vol Timing,naive_iid,160,0.5424,0.444
+Regime-Vol + Low-Vol Timing,naive_iid,161,0.8214,0.406
+Regime-Vol + Low-Vol Timing,naive_iid,162,-0.0764,0.796
+Regime-Vol + Low-Vol Timing,naive_iid,163,-3.0978,1.0
+Regime-Vol + Low-Vol Timing,naive_iid,164,1.043,0.426
+Regime-Vol + Low-Vol Timing,naive_iid,165,-0.0192,0.758
+Regime-Vol + Low-Vol Timing,naive_iid,166,1.5151,0.132
+Regime-Vol + Low-Vol Timing,naive_iid,167,-2.2819,1.0
+Regime-Vol + Low-Vol Timing,naive_iid,168,0.0814,0.432
+Regime-Vol + Low-Vol Timing,naive_iid,169,1.9971,0.078
+Regime-Vol + Low-Vol Timing,naive_iid,170,-2.1007,1.0
+Regime-Vol + Low-Vol Timing,naive_iid,171,-0.5411,0.832
+Regime-Vol + Low-Vol Timing,naive_iid,172,-0.6194,0.784
+Regime-Vol + Low-Vol Timing,naive_iid,173,2.8355,0.01
+Regime-Vol + Low-Vol Timing,naive_iid,174,3.1522,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,175,-1.0101,0.814
+Regime-Vol + Low-Vol Timing,naive_iid,176,-0.5072,0.8
+Regime-Vol + Low-Vol Timing,naive_iid,177,2.4506,0.02
+Regime-Vol + Low-Vol Timing,naive_iid,178,-0.1231,0.78
+Regime-Vol + Low-Vol Timing,naive_iid,179,-0.0875,0.778
+Regime-Vol + Low-Vol Timing,naive_iid,180,3.1297,0.002
+Regime-Vol + Low-Vol Timing,naive_iid,181,-1.1022,0.824
+Regime-Vol + Low-Vol Timing,naive_iid,182,0.105,0.43
+Regime-Vol + Low-Vol Timing,naive_iid,183,1.1081,0.37
+Regime-Vol + Low-Vol Timing,naive_iid,184,0.95,0.318
+Regime-Vol + Low-Vol Timing,naive_iid,185,1.0698,0.376
+Regime-Vol + Low-Vol Timing,naive_iid,186,-1.6945,0.99
+Regime-Vol + Low-Vol Timing,naive_iid,187,-1.3979,0.848
+Regime-Vol + Low-Vol Timing,naive_iid,188,-0.6842,0.816
+Regime-Vol + Low-Vol Timing,naive_iid,189,1.271,0.388
+Regime-Vol + Low-Vol Timing,naive_iid,190,1.7506,0.076
+Regime-Vol + Low-Vol Timing,naive_iid,191,0.0325,0.436
+Regime-Vol + Low-Vol Timing,naive_iid,192,2.0209,0.066
+Regime-Vol + Low-Vol Timing,naive_iid,193,0.2647,0.416
+Regime-Vol + Low-Vol Timing,naive_iid,194,-0.6679,0.838
+Regime-Vol + Low-Vol Timing,naive_iid,195,0.4236,0.424
+Regime-Vol + Low-Vol Timing,naive_iid,196,1.2411,0.37
+Regime-Vol + Low-Vol Timing,naive_iid,197,2.5023,0.004
+Regime-Vol + Low-Vol Timing,naive_iid,198,0.1466,0.44
+Regime-Vol + Low-Vol Timing,naive_iid,199,2.4836,0.006
+Regime-Vol + Low-Vol Timing,block7d_hour,0,-1.1567,0.86
+Regime-Vol + Low-Vol Timing,block7d_hour,1,-0.7005,0.106
+Regime-Vol + Low-Vol Timing,block7d_hour,2,-0.6841,0.114
+Regime-Vol + Low-Vol Timing,block7d_hour,3,0.2958,0.948
+Regime-Vol + Low-Vol Timing,block7d_hour,4,-1.6071,0.658
+Regime-Vol + Low-Vol Timing,block7d_hour,5,1.6448,0.564
+Regime-Vol + Low-Vol Timing,block7d_hour,6,-0.7451,0.92
+Regime-Vol + Low-Vol Timing,block7d_hour,7,1.7852,0.502
+Regime-Vol + Low-Vol Timing,block7d_hour,8,-0.3583,0.704
+Regime-Vol + Low-Vol Timing,block7d_hour,9,0.945,0.1
+Regime-Vol + Low-Vol Timing,block7d_hour,10,0.5729,0.982
+Regime-Vol + Low-Vol Timing,block7d_hour,11,0.3421,0.542
+Regime-Vol + Low-Vol Timing,block7d_hour,12,0.21,0.618
+Regime-Vol + Low-Vol Timing,block7d_hour,13,-1.4341,0.688
+Regime-Vol + Low-Vol Timing,block7d_hour,14,0.0382,0.548
+Regime-Vol + Low-Vol Timing,block7d_hour,15,1.225,0.534
+Regime-Vol + Low-Vol Timing,block7d_hour,16,-0.9449,0.428
+Regime-Vol + Low-Vol Timing,block7d_hour,17,0.5424,0.16
+Regime-Vol + Low-Vol Timing,block7d_hour,18,1.2547,0.686
+Regime-Vol + Low-Vol Timing,block7d_hour,19,0.5702,0.782
+Regime-Vol + Low-Vol Timing,block7d_hour,20,1.9106,0.442
+Regime-Vol + Low-Vol Timing,block7d_hour,21,-1.9236,0.764
+Regime-Vol + Low-Vol Timing,block7d_hour,22,-1.3408,0.928
+Regime-Vol + Low-Vol Timing,block7d_hour,23,0.8977,0.512
+Regime-Vol + Low-Vol Timing,block7d_hour,24,-1.0429,0.122
+Regime-Vol + Low-Vol Timing,block7d_hour,25,-0.9286,0.98
+Regime-Vol + Low-Vol Timing,block7d_hour,26,1.2988,0.756
+Regime-Vol + Low-Vol Timing,block7d_hour,27,0.0574,0.698
+Regime-Vol + Low-Vol Timing,block7d_hour,28,2.5207,0.076
+Regime-Vol + Low-Vol Timing,block7d_hour,29,0.4775,0.606
+Regime-Vol + Low-Vol Timing,block7d_hour,30,1.5155,0.172
+Regime-Vol + Low-Vol Timing,block7d_hour,31,1.1842,0.496
+Regime-Vol + Low-Vol Timing,block7d_hour,32,-0.6477,0.888
+Regime-Vol + Low-Vol Timing,block7d_hour,33,0.4236,0.656
+Regime-Vol + Low-Vol Timing,block7d_hour,34,0.0489,0.188
+Regime-Vol + Low-Vol Timing,block7d_hour,35,0.3143,0.838
+Regime-Vol + Low-Vol Timing,block7d_hour,36,-0.0902,0.38
+Regime-Vol + Low-Vol Timing,block7d_hour,37,0.8311,0.248
+Regime-Vol + Low-Vol Timing,block7d_hour,38,-0.891,0.614
+Regime-Vol + Low-Vol Timing,block7d_hour,39,-0.9552,0.394
+Regime-Vol + Low-Vol Timing,block7d_hour,40,-0.0978,0.3
+Regime-Vol + Low-Vol Timing,block7d_hour,41,2.0209,0.116
+Regime-Vol + Low-Vol Timing,block7d_hour,42,1.4179,0.032
+Regime-Vol + Low-Vol Timing,block7d_hour,43,1.8896,0.122
+Regime-Vol + Low-Vol Timing,block7d_hour,44,0.1046,0.112
+Regime-Vol + Low-Vol Timing,block7d_hour,45,0.9288,0.196
+Regime-Vol + Low-Vol Timing,block7d_hour,46,0.8961,0.476
+Regime-Vol + Low-Vol Timing,block7d_hour,47,1.8911,0.124
+Regime-Vol + Low-Vol Timing,block7d_hour,48,-0.1467,0.706
+Regime-Vol + Low-Vol Timing,block7d_hour,49,-0.7168,0.618
+Regime-Vol + Low-Vol Timing,block7d_hour,50,-2.2983,0.92
+Regime-Vol + Low-Vol Timing,block7d_hour,51,-0.1923,0.498
+Regime-Vol + Low-Vol Timing,block7d_hour,52,-0.1629,0.534
+Regime-Vol + Low-Vol Timing,block7d_hour,53,0.668,0.678
+Regime-Vol + Low-Vol Timing,block7d_hour,54,-0.652,0.68
+Regime-Vol + Low-Vol Timing,block7d_hour,55,1.4829,0.08
+Regime-Vol + Low-Vol Timing,block7d_hour,56,1.5644,0.498
+Regime-Vol + Low-Vol Timing,block7d_hour,57,0.1466,0.344
+Regime-Vol + Low-Vol Timing,block7d_hour,58,0.6124,0.898
+Regime-Vol + Low-Vol Timing,block7d_hour,59,1.3749,0.086
+Regime-Vol + Low-Vol Timing,block7d_hour,60,0.5348,0.52
+Regime-Vol + Low-Vol Timing,block7d_hour,61,-1.0191,0.782
+Regime-Vol + Low-Vol Timing,block7d_hour,62,-0.1225,0.652
+Regime-Vol + Low-Vol Timing,block7d_hour,63,1.499,0.172
+Regime-Vol + Low-Vol Timing,block7d_hour,64,0.2034,0.704
+Regime-Vol + Low-Vol Timing,block7d_hour,65,-1.8903,0.912
+Regime-Vol + Low-Vol Timing,block7d_hour,66,1.0755,0.426
+Regime-Vol + Low-Vol Timing,block7d_hour,67,1.1731,0.188
+Regime-Vol + Low-Vol Timing,block7d_hour,68,0.9273,0.15
+Regime-Vol + Low-Vol Timing,block7d_hour,69,-1.4329,0.882
+Regime-Vol + Low-Vol Timing,block7d_hour,70,-0.0955,0.558
+Regime-Vol + Low-Vol Timing,block7d_hour,71,3.2911,0.44
+Regime-Vol + Low-Vol Timing,block7d_hour,72,0.6623,0.052
+Regime-Vol + Low-Vol Timing,block7d_hour,73,-0.4563,0.844
+Regime-Vol + Low-Vol Timing,block7d_hour,74,-1.2247,0.488
+Regime-Vol + Low-Vol Timing,block7d_hour,75,-0.2976,0.268
+Regime-Vol + Low-Vol Timing,block7d_hour,76,1.0663,0.452
+Regime-Vol + Low-Vol Timing,block7d_hour,77,-0.3249,0.616
+Regime-Vol + Low-Vol Timing,block7d_hour,78,-0.5073,0.428
+Regime-Vol + Low-Vol Timing,block7d_hour,79,-0.2625,0.998
+Regime-Vol + Low-Vol Timing,block7d_hour,80,-2.1018,0.974
+Regime-Vol + Low-Vol Timing,block7d_hour,81,1.5923,0.336
+Regime-Vol + Low-Vol Timing,block7d_hour,82,1.6951,0.556
+Regime-Vol + Low-Vol Timing,block7d_hour,83,1.8549,0.312
+Regime-Vol + Low-Vol Timing,block7d_hour,84,2.5207,0.622
+Regime-Vol + Low-Vol Timing,block7d_hour,85,1.9448,0.128
+Regime-Vol + Low-Vol Timing,block7d_hour,86,-0.2293,0.452
+Regime-Vol + Low-Vol Timing,block7d_hour,87,1.0815,0.188
+Regime-Vol + Low-Vol Timing,block7d_hour,88,3.7828,0.004
+Regime-Vol + Low-Vol Timing,block7d_hour,89,0.5424,0.412
+Regime-Vol + Low-Vol Timing,block7d_hour,90,-0.1925,0.272
+Regime-Vol + Low-Vol Timing,block7d_hour,91,-1.089,0.862
+Regime-Vol + Low-Vol Timing,block7d_hour,92,1.0698,0.474
+Regime-Vol + Low-Vol Timing,block7d_hour,93,-1.1025,0.864
+Regime-Vol + Low-Vol Timing,block7d_hour,94,0.7495,0.96
+Regime-Vol + Low-Vol Timing,block7d_hour,95,3.5057,0.11
+Regime-Vol + Low-Vol Timing,block7d_hour,96,2.0653,0.326
+Regime-Vol + Low-Vol Timing,block7d_hour,97,0.9609,0.9
+Regime-Vol + Low-Vol Timing,block7d_hour,98,0.035,0.776
+Regime-Vol + Low-Vol Timing,block7d_hour,99,-0.9286,0.496
+Regime-Vol + Low-Vol Timing,block7d_hour,100,-2.4852,0.886
+Regime-Vol + Low-Vol Timing,block7d_hour,101,0.6679,0.608
+Regime-Vol + Low-Vol Timing,block7d_hour,102,-0.2673,0.754
+Regime-Vol + Low-Vol Timing,block7d_hour,103,1.0826,0.826
+Regime-Vol + Low-Vol Timing,block7d_hour,104,1.0023,0.1
+Regime-Vol + Low-Vol Timing,block7d_hour,105,0.2933,0.254
+Regime-Vol + Low-Vol Timing,block7d_hour,106,-0.0573,0.038
+Regime-Vol + Low-Vol Timing,block7d_hour,107,2.6081,0.018
+Regime-Vol + Low-Vol Timing,block7d_hour,108,2.2655,0.272
+Regime-Vol + Low-Vol Timing,block7d_hour,109,1.059,0.558
+Regime-Vol + Low-Vol Timing,block7d_hour,110,-0.2673,0.92
+Regime-Vol + Low-Vol Timing,block7d_hour,111,3.7163,0.002
+Regime-Vol + Low-Vol Timing,block7d_hour,112,-0.6873,0.262
+Regime-Vol + Low-Vol Timing,block7d_hour,113,0.8213,0.482
+Regime-Vol + Low-Vol Timing,block7d_hour,114,3.0283,0.024
+Regime-Vol + Low-Vol Timing,block7d_hour,115,0.385,0.734
+Regime-Vol + Low-Vol Timing,block7d_hour,116,0.0955,0.682
+Regime-Vol + Low-Vol Timing,block7d_hour,117,0.6108,0.344
+Regime-Vol + Low-Vol Timing,block7d_hour,118,0.8049,0.234
+Regime-Vol + Low-Vol Timing,block7d_hour,119,0.8224,0.458
+Regime-Vol + Low-Vol Timing,block7d_hour,120,-0.8802,0.168
+Regime-Vol + Low-Vol Timing,block7d_hour,121,1.5045,0.59
+Regime-Vol + Low-Vol Timing,block7d_hour,122,0.9972,0.68
+Regime-Vol + Low-Vol Timing,block7d_hour,123,0.9622,0.66
+Regime-Vol + Low-Vol Timing,block7d_hour,124,0.191,0.808
+Regime-Vol + Low-Vol Timing,block7d_hour,125,0.4074,0.506
+Regime-Vol + Low-Vol Timing,block7d_hour,126,-0.1141,0.504
+Regime-Vol + Low-Vol Timing,block7d_hour,127,-1.0753,0.394
+Regime-Vol + Low-Vol Timing,block7d_hour,128,1.8727,0.126
+Regime-Vol + Low-Vol Timing,block7d_hour,129,-0.1051,0.74
+Regime-Vol + Low-Vol Timing,block7d_hour,130,0.07,0.558
+Regime-Vol + Low-Vol Timing,block7d_hour,131,0.1528,0.974
+Regime-Vol + Low-Vol Timing,block7d_hour,132,1.7852,0.334
+Regime-Vol + Low-Vol Timing,block7d_hour,133,-0.5247,0.966
+Regime-Vol + Low-Vol Timing,block7d_hour,134,0.191,0.806
+Regime-Vol + Low-Vol Timing,block7d_hour,135,0.2281,0.294
+Regime-Vol + Low-Vol Timing,block7d_hour,136,-0.3748,0.804
+Regime-Vol + Low-Vol Timing,block7d_hour,137,-2.8094,0.994
+Regime-Vol + Low-Vol Timing,block7d_hour,138,3.186,0.112
+Regime-Vol + Low-Vol Timing,block7d_hour,139,1.5557,0.22
+Regime-Vol + Low-Vol Timing,block7d_hour,140,0.1528,0.864
+Regime-Vol + Low-Vol Timing,block7d_hour,141,0.7522,0.66
+Regime-Vol + Low-Vol Timing,block7d_hour,142,-0.847,0.7
+Regime-Vol + Low-Vol Timing,block7d_hour,143,-0.0814,0.928
+Regime-Vol + Low-Vol Timing,block7d_hour,144,0.6124,0.896
+Regime-Vol + Low-Vol Timing,block7d_hour,145,2.2409,0.198
+Regime-Vol + Low-Vol Timing,block7d_hour,146,-1.2599,0.994
+Regime-Vol + Low-Vol Timing,block7d_hour,147,0.5923,0.714
+Regime-Vol + Low-Vol Timing,block7d_hour,148,3.0058,0.012
+Regime-Vol + Low-Vol Timing,block7d_hour,149,-1.0148,0.47
+Regime-Vol + Low-Vol Timing,block7d_hour,150,1.2248,0.328
+Regime-Vol + Low-Vol Timing,block7d_hour,151,-1.7578,0.95
+Regime-Vol + Low-Vol Timing,block7d_hour,152,1.6052,0.842
+Regime-Vol + Low-Vol Timing,block7d_hour,153,-0.2974,0.732
+Regime-Vol + Low-Vol Timing,block7d_hour,154,0.4012,0.694
+Regime-Vol + Low-Vol Timing,block7d_hour,155,-0.7333,0.588
+Regime-Vol + Low-Vol Timing,block7d_hour,156,1.225,0.518
+Regime-Vol + Low-Vol Timing,block7d_hour,157,0.9853,0.458
+Regime-Vol + Low-Vol Timing,block7d_hour,158,-1.1275,0.754
+Regime-Vol + Low-Vol Timing,block7d_hour,159,-0.4073,0.576
+Regime-Vol + Low-Vol Timing,block7d_hour,160,0.5424,0.436
+Regime-Vol + Low-Vol Timing,block7d_hour,161,0.8214,0.698
+Regime-Vol + Low-Vol Timing,block7d_hour,162,-0.0764,0.702
+Regime-Vol + Low-Vol Timing,block7d_hour,163,-3.0978,0.992
+Regime-Vol + Low-Vol Timing,block7d_hour,164,1.043,0.034
+Regime-Vol + Low-Vol Timing,block7d_hour,165,-0.0192,0.246
+Regime-Vol + Low-Vol Timing,block7d_hour,166,1.5151,0.528
+Regime-Vol + Low-Vol Timing,block7d_hour,167,-2.2819,0.96
+Regime-Vol + Low-Vol Timing,block7d_hour,168,0.0814,0.652
+Regime-Vol + Low-Vol Timing,block7d_hour,169,1.9971,0.464
+Regime-Vol + Low-Vol Timing,block7d_hour,170,-2.1007,0.936
+Regime-Vol + Low-Vol Timing,block7d_hour,171,-0.5411,0.94
+Regime-Vol + Low-Vol Timing,block7d_hour,172,-0.6194,0.996
+Regime-Vol + Low-Vol Timing,block7d_hour,173,2.8355,0.08
+Regime-Vol + Low-Vol Timing,block7d_hour,174,3.1522,0.322
+Regime-Vol + Low-Vol Timing,block7d_hour,175,-1.0101,0.89
+Regime-Vol + Low-Vol Timing,block7d_hour,176,-0.5072,0.788
+Regime-Vol + Low-Vol Timing,block7d_hour,177,2.4506,0.134
+Regime-Vol + Low-Vol Timing,block7d_hour,178,-0.1231,0.176
+Regime-Vol + Low-Vol Timing,block7d_hour,179,-0.0875,0.494
+Regime-Vol + Low-Vol Timing,block7d_hour,180,3.1297,0.006
+Regime-Vol + Low-Vol Timing,block7d_hour,181,-1.1022,0.618
+Regime-Vol + Low-Vol Timing,block7d_hour,182,0.105,0.494
+Regime-Vol + Low-Vol Timing,block7d_hour,183,1.1081,0.606
+Regime-Vol + Low-Vol Timing,block7d_hour,184,0.95,0.806
+Regime-Vol + Low-Vol Timing,block7d_hour,185,1.0698,0.186
+Regime-Vol + Low-Vol Timing,block7d_hour,186,-1.6945,0.984
+Regime-Vol + Low-Vol Timing,block7d_hour,187,-1.3979,0.818
+Regime-Vol + Low-Vol Timing,block7d_hour,188,-0.6842,0.61
+Regime-Vol + Low-Vol Timing,block7d_hour,189,1.271,0.33
+Regime-Vol + Low-Vol Timing,block7d_hour,190,1.7506,0.508
+Regime-Vol + Low-Vol Timing,block7d_hour,191,0.0325,0.244
+Regime-Vol + Low-Vol Timing,block7d_hour,192,2.0209,0.242
+Regime-Vol + Low-Vol Timing,block7d_hour,193,0.2647,0.652
+Regime-Vol + Low-Vol Timing,block7d_hour,194,-0.6679,0.898
+Regime-Vol + Low-Vol Timing,block7d_hour,195,0.4236,0.52
+Regime-Vol + Low-Vol Timing,block7d_hour,196,1.2411,0.262
+Regime-Vol + Low-Vol Timing,block7d_hour,197,2.5023,0.306
+Regime-Vol + Low-Vol Timing,block7d_hour,198,0.1466,0.742
+Regime-Vol + Low-Vol Timing,block7d_hour,199,2.4836,0.358

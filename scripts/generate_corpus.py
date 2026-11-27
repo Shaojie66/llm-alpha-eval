@@ -1,14 +1,15 @@
-"""Generate and freeze LLM trading hypotheses into `corpus/<model_slug>/` via OpenAI-compatible HTTP.
+"""Generate and freeze LLM trading hypotheses into `corpus/<model_slug>/`.
 
 Usage:
     # Export blinded 30-slot prompt specification
     uv run python scripts/generate_corpus.py --export-spec
 
-    # Query a local Ollama or OpenAI-compatible endpoint (URL supplied via --base-url or OPENAI_BASE_URL)
+    # Query a local Ollama endpoint (with explicit non-thinking mode for fast code emission)
     uv run python scripts/generate_corpus.py \\
         --model-slug qwen3-8b \\
         --model qwen3:8b \\
-        --base-url "$OLLAMA_URL"
+        --base-url "$OLLAMA_URL" \\
+        --ollama-no-think
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ import os
 from pathlib import Path
 
 from alpha_eval.llm.prompts import PROMPT_SLOTS, SYSTEM_PROMPT, build_user_prompt, export_prompt_spec
-from alpha_eval.llm.runner import query_openai_compat
+from alpha_eval.llm.runner import query_ollama_chat, query_openai_compat
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -29,11 +30,12 @@ def main() -> None:
     ap.add_argument("--corpus-dir", type=Path, default=ROOT / "corpus")
     ap.add_argument("--export-spec", action="store_true", help="Export prompt_spec.json and exit")
     ap.add_argument("--model-slug", help="Directory name under corpus/, e.g. qwen3-8b")
-    ap.add_argument("--model", help="Model identifier sent to the OpenAI-compatible endpoint")
+    ap.add_argument("--model", help="Model identifier sent to the endpoint")
     ap.add_argument("--base-url", default=os.environ.get("OPENAI_BASE_URL", ""))
     ap.add_argument("--api-key", default=os.environ.get("OPENAI_API_KEY", "ollama"))
+    ap.add_argument("--ollama-no-think", action="store_true", help="Use Ollama /api/chat with think=false")
     ap.add_argument("--temperature", type=float, default=0.3)
-    ap.add_argument("--max-tokens", type=int, default=3072)
+    ap.add_argument("--max-tokens", type=int, default=2048)
     ap.add_argument("--timeout", type=float, default=240.0)
     ap.add_argument("--overwrite", action="store_true")
     args = ap.parse_args()
@@ -49,8 +51,9 @@ def main() -> None:
     out_dir = args.corpus_dir / args.model_slug
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest_path = out_dir / "manifest.jsonl"
+    if args.overwrite and manifest_path.exists():
+        manifest_path.unlink()
 
-    records: list[dict[str, object]] = []
     for idx, slot in enumerate(PROMPT_SLOTS, 1):
         py_path = out_dir / f"{slot.slot_id}.py"
         if py_path.exists() and not args.overwrite:
@@ -60,16 +63,28 @@ def main() -> None:
             )
             continue
         user_prompt = build_user_prompt(slot)
-        res = query_openai_compat(
-            base_url=args.base_url,
-            model=args.model,
-            system_prompt=SYSTEM_PROMPT,
-            user_prompt=user_prompt,
-            api_key=args.api_key,
-            temperature=args.temperature,
-            max_tokens=args.max_tokens,
-            timeout_s=args.timeout,
-        )
+        if args.ollama_no_think:
+            res = query_ollama_chat(
+                base_url=args.base_url,
+                model=args.model,
+                system_prompt=SYSTEM_PROMPT,
+                user_prompt=user_prompt,
+                think=False,
+                temperature=args.temperature,
+                max_tokens=args.max_tokens,
+                timeout_s=args.timeout,
+            )
+        else:
+            res = query_openai_compat(
+                base_url=args.base_url,
+                model=args.model,
+                system_prompt=SYSTEM_PROMPT,
+                user_prompt=user_prompt,
+                api_key=args.api_key,
+                temperature=args.temperature,
+                max_tokens=args.max_tokens,
+                timeout_s=args.timeout,
+            )
         py_path.write_text(str(res["code"]), encoding="utf-8")
         rec: dict[str, object] = {
             "model_slug": args.model_slug,
@@ -81,7 +96,6 @@ def main() -> None:
             "completion_tokens": res["completion_tokens"],
             "code_chars": len(str(res["code"])),
         }
-        records.append(rec)
         with manifest_path.open("a", encoding="utf-8") as mf:
             mf.write(json.dumps(rec) + "\n")
         print(

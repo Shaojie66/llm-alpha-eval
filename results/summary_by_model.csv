@@ -1,0 +1,7 @@
+model_slug,model_display,model_tier,n_generated,n_contract_valid,n_causal_valid,n_causal_leak,n_ast_dup,unique_canonical_ratio,unique_exact_ratio,n_g1_passed,n_g2_passed,n_g3_passed,n_g4_passed,n_fdr_survivor,median_is_sharpe,median_wf_sharpe_10bps,median_wf_sharpe_80bps,median_eth_wf_sharpe
+gemini-4-carbon,Gemini 4 Carbon,frontier_cloud,30,30,29,0,0,1.0,1.0,25,8,4,0,0,1.18,0.212,-2.55,0.182
+gpt-6.2-sol,GPT-6.2 Sol,frontier_cloud,30,30,30,0,0,1.0,1.0,8,2,0,0,0,0.4,-0.194,-4.486,-0.278
+claude-sonnet-5-5,Claude Sonnet 5.5,frontier_cloud,30,30,24,0,0,1.0,1.0,11,3,0,0,0,0.63,-0.399,-4.436,-0.369
+gemini-3.8-flash,Gemini 3.8 Flash,fast_cloud,30,30,22,0,0,1.0,1.0,9,5,0,0,0,0.633,-0.892,-5.747,-0.652
+gemma4-26b,Gemma 4 26B,local_open,30,26,23,0,0,1.0,1.0,2,1,0,0,0,0.295,0.107,-1.119,-0.119
+qwen3-8b,Qwen 3 8B,local_open,30,25,11,1,0,1.0,1.0,2,1,0,0,0,0.0,-0.529,-6.472,-0.698

@@ -247,10 +247,11 @@ def render_vignette_figure(
             label=labels[fam],
         )
     ax2.axhline(0.0, color="#d62828", ls="--", lw=1.4, label="Template Peak Boundary (0 = Peak)")
+    ax2.set_ylim(-27.0, 2.5)
     ax2.set_xlabel("Observed Prefix Length K (months since 2022-11)")
     ax2.set_ylabel("Implied Position Relative to Peak (months; <0 pre-peak, >0 post-peak)")
     ax2.set_title("B. Rolling-Cutoff Stopping-Time Drift")
-    ax2.legend(frameon=False, fontsize=8.0, loc="best")
+    ax2.legend(frameon=False, fontsize=8.0, loc="lower right")
 
     fig.tight_layout()
     out_path.parent.mkdir(parents=True, exist_ok=True)

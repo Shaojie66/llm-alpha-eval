@@ -194,26 +194,28 @@ def plot_sharpe_deflation(ledger: pd.DataFrame, out_path: Path) -> Path:
 
     # Left panel: IS Sharpe distribution of G2-rejected vs G2-passed
     if len(is_only) > 0:
-        ax1.hist(
-            pd.to_numeric(is_only["g1_best_sharpe"], errors="coerce").dropna(),
-            bins=22,
-            alpha=0.55,
-            color="#8d99ae",
-            label=f"Stopped before OOS (n={len(is_only)})",
+        is_vals = pd.to_numeric(is_only["g1_best_sharpe"], errors="coerce").dropna()
+        clipped = np.clip(is_vals, -2.5, 2.0)
+        n_clip = int((is_vals < -2.5).sum())
+        lbl_stop = f"Stopped before OOS (n={len(is_vals)}" + (
+            f", {n_clip} < -2.5 clipped)" if n_clip else ")"
         )
+        ax1.hist(clipped, bins=24, range=(-2.5, 2.0), alpha=0.55, color="#8d99ae", label=lbl_stop)
     if len(oos) > 0:
         ax1.hist(
             pd.to_numeric(oos["g1_best_sharpe"], errors="coerce").dropna(),
-            bins=15,
-            alpha=0.75,
+            bins=18,
+            range=(-2.5, 2.0),
+            alpha=0.82,
             color="#2a9d8f",
             label=f"Passed G1+G2 into OOS (n={len(oos)})",
         )
     ax1.axvline(0.5, color="#333333", ls="--", lw=1.1, label="G1 Min Sharpe = 0.5")
+    ax1.set_xlim(-2.6, 2.0)
     ax1.set_xlabel("In-Sample Optimized Sharpe (BTCUSDT 1h, 10 bps)")
     ax1.set_ylabel("Strategy Count")
     ax1.set_title("A. In-Sample Sharpe Illusion Before Permutation Gate")
-    ax1.legend(frameon=False, fontsize=8.5)
+    ax1.legend(frameon=False, fontsize=8.2, loc="upper left")
 
     # Right panel: IS vs WF OOS Sharpe scatter for OOS-touching strategies (10 bps vs 80 bps)
     if len(oos) > 0:
@@ -223,17 +225,25 @@ def plot_sharpe_deflation(ledger: pd.DataFrame, out_path: Path) -> Path:
         for xi, y1, y8 in zip(x_is, y_10, y_80, strict=True):
             if np.isfinite(y1) and np.isfinite(y8):
                 ax2.plot([xi, xi], [y8, y1], color="#cccccc", lw=1.0, zorder=1)
-        ax2.scatter(x_is, y_10, s=55, color="#1b4965", alpha=0.85, label="OOS WF Sharpe @ 10 bps", zorder=3)
+        ax2.scatter(x_is, y_10, s=55, color="#1b4965", alpha=0.88, label="OOS WF Sharpe @ 10 bps", zorder=3)
         ax2.scatter(
-            x_is, y_80, s=42, color="#e76f51", marker="v", alpha=0.8, label="OOS WF Sharpe @ 80 bps", zorder=2
+            x_is,
+            y_80,
+            s=42,
+            color="#e76f51",
+            marker="v",
+            alpha=0.82,
+            label="OOS WF Sharpe @ 80 bps",
+            zorder=2,
         )
 
-        lim_max = max(2.5, float(np.nanmax(x_is)) + 0.3)
-        lim_min = min(-1.0, float(np.nanmin(np.r_[y_10, y_80])) - 0.3)
-        diag = np.linspace(0.0, lim_max, 50)
+        lim_max = max(2.0, float(np.nanmax(x_is)) + 0.35)
+        lim_min = min(-1.0, float(np.nanmin(np.r_[y_10, y_80])) - 0.6)
+        diag = np.linspace(0.4, lim_max, 50)
         ax2.plot(diag, diag, color="#666666", ls=":", lw=1.1, label="No Deflation (OOS = IS)")
         ax2.axhline(0.3, color="#2a9d8f", ls="--", lw=1.0, label="G3 Threshold = 0.3")
         ax2.axhline(0.0, color="#333333", lw=0.8)
+        ax2.set_xlim(0.4, lim_max)
         ax2.set_ylim(lim_min, lim_max)
     else:
         ax2.text(
@@ -249,7 +259,7 @@ def plot_sharpe_deflation(ledger: pd.DataFrame, out_path: Path) -> Path:
     ax2.set_xlabel("In-Sample Optimized Sharpe (10 bps)")
     ax2.set_ylabel("Walk-Forward Out-of-Sample Net Sharpe")
     ax2.set_title("B. In-Sample to Out-of-Sample Sharpe Deflation")
-    ax2.legend(frameon=False, fontsize=8.3, loc="upper left")
+    ax2.legend(frameon=False, fontsize=8.2, loc="lower right")
 
     fig.tight_layout()
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -259,27 +269,26 @@ def plot_sharpe_deflation(ledger: pd.DataFrame, out_path: Path) -> Path:
 
 
 def plot_llm_diagnostics(ledger: pd.DataFrame, summary: pd.DataFrame, out_path: Path) -> Path:
-    """Figure 4: Look-ahead leakage & AST structural uniqueness by model + BH FDR penalty curve."""
+    """Figure 4: Single-pass code/causal reliability vs OOS entry rate + BH FDR penalty curve."""
     _apply_style()
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.0, 4.8))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 4.9))
 
     labels = list(summary["model_display"])
     x = np.arange(len(labels))
-    w = 0.34
-    leak_rate = (
-        100.0
-        * summary["n_causal_leak"].to_numpy(dtype=float)
-        / np.maximum(1, summary["n_contract_valid"].to_numpy(dtype=float))
-    )
-    uniq_rate = 100.0 * summary["unique_canonical_ratio"].to_numpy(dtype=float)
+    w = 0.27
+    n_gen = np.maximum(1, summary["n_generated"].to_numpy(dtype=float))
+    causal_rate = 100.0 * summary["n_causal_valid"].to_numpy(dtype=float) / n_gen
+    g1_rate = 100.0 * summary["n_g1_passed"].to_numpy(dtype=float) / n_gen
+    g2_rate = 100.0 * summary["n_g2_passed"].to_numpy(dtype=float) / n_gen
 
-    ax1.bar(x - w / 2, uniq_rate, width=w, color="#1b4965", label="Canonical AST Uniqueness (%)")
-    ax1.bar(x + w / 2, leak_rate, width=w, color="#d62828", label="Causal Look-Ahead Leak Rate (%)")
-    ax1.set_xticks(x, labels, rotation=22, ha="right")
-    ax1.set_ylim(0, 112)
-    ax1.set_ylabel("Percentage of Contract-Valid Strategies (%)")
-    ax1.set_title("A. Structural Novelty vs. Look-Ahead Hallucination")
-    ax1.legend(frameon=False, fontsize=8.5)
+    ax1.bar(x - w, causal_rate, width=w, color="#1b4965", label="Executable & Causal Pass (%)")
+    ax1.bar(x, g1_rate, width=w, color="#5fa8d3", label="G1: IS Sharpe & Plateau (%)")
+    ax1.bar(x + w, g2_rate, width=w, color="#e76f51", label="G2: Entered OOS (p < 0.01) (%)")
+    ax1.set_xticks(x, labels, rotation=20, ha="right")
+    ax1.set_ylim(0, 128)
+    ax1.set_ylabel("Share of 30 Blind Prompts (%)")
+    ax1.set_title("A. Code & Causal Reliability vs. In-Sample Survival")
+    ax1.legend(frameon=False, fontsize=8.1, loc="upper right")
 
     # Right panel: BH adjustment of OOS p-values
     oos = ledger[ledger["touched_oos"].astype(bool)].copy()

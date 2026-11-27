@@ -1,4 +1,4 @@
-"""OpenAI-compatible LLM generation adapter and deterministic Python code extraction."""
+"""OpenAI-compatible and Ollama native LLM generation adapters + Python code extraction."""
 
 from __future__ import annotations
 
@@ -63,9 +63,6 @@ def query_openai_compat(
 
     msg = data["choices"][0]["message"]
     content = str(msg.get("content") or "")
-    # Some local reasoning endpoints place chain-of-thought in `reasoning` / `reasoning_content`.
-    if not content.strip() and msg.get("reasoning"):
-        content = str(msg["reasoning"])
     usage = data.get("usage", {})
     return {
         "raw_text": content,
@@ -73,4 +70,50 @@ def query_openai_compat(
         "elapsed_s": round(elapsed, 2),
         "prompt_tokens": usage.get("prompt_tokens"),
         "completion_tokens": usage.get("completion_tokens"),
+    }
+
+
+def query_ollama_chat(
+    base_url: str,
+    model: str,
+    system_prompt: str,
+    user_prompt: str,
+    think: bool = False,
+    temperature: float = 0.3,
+    max_tokens: int = 2048,
+    timeout_s: float = 240.0,
+) -> dict[str, Any]:
+    """Send a single request to Ollama's native `/api/chat` endpoint with explicit `think` control."""
+    root = base_url.rstrip("/")
+    if root.endswith("/v1"):
+        root = root[:-3]
+    endpoint = root + "/api/chat"
+
+    payload: dict[str, Any] = {
+        "model": model,
+        "stream": False,
+        "think": think,
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+        "options": {
+            "temperature": temperature,
+            "num_predict": max_tokens,
+        },
+    }
+
+    t0 = time.monotonic()
+    resp = requests.post(endpoint, json=payload, timeout=timeout_s)
+    resp.raise_for_status()
+    data = resp.json()
+    elapsed = time.monotonic() - t0
+
+    content = str(data.get("message", {}).get("content") or "")
+    return {
+        "raw_text": content,
+        "code": extract_python_code(content),
+        "elapsed_s": round(elapsed, 2),
+        "prompt_tokens": data.get("prompt_eval_count"),
+        "completion_tokens": data.get("eval_count"),
     }
