@@ -1,0 +1,7 @@
+#!/bin/sh
+# Pre-commit quality gate: lint, formatting, type-checking, unit and hygiene tests.
+set -e
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy
+uv run pytest -q

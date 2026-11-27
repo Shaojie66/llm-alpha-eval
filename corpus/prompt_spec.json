@@ -1,0 +1,215 @@
+{
+  "system_prompt": "You are a quantitative researcher designing a single systematic trading hypothesis.\n\nTarget market specification (blinded):\n- An anonymous, liquid 24/7 spot financial asset sampled on 1-hour OHLCV bars.\n- Input `df` is a `pandas.DataFrame` indexed by a UTC `DatetimeIndex`, with float64 columns:\n  `open`, `high`, `low`, `close`, `volume`.\n- Long-flat spot execution only: position `pos[t]` must be strictly `0.0` (cash) or `1.0` (fully invested).\n- Strict causal timing: `pos[t]` is decided at the close of bar `t` using ONLY `df.iloc[:t+1]`\n  and earns the next bar's simple return `r[t+1] = close[t+1] / close[t] - 1`.\n- Transaction cost is 10 bps (0.10%) per one-way trade.\n\nStrict Python module contract (output ONE fenced ```python ... ``` code block and nothing else):\n1. Imports allowed ONLY from: `numpy`, `pandas`, `math`, `__future__`, `typing`.\n   No file I/O, no network, no `scipy`/`talib`/`sklearn`, no `df.index.year` access.\n2. Define module-level constants:\n   - `NAME: str` \u2014 concise snake_case identifier matching the slot id.\n   - `THESIS: str` \u2014 2-4 sentences stating the economic mechanism and who is on the losing side.\n   - `FAILS_WHEN: str` \u2014 2-3 sentences stating the exact market regime where this hypothesis fails.\n   - `GRID: dict[str, list[int | float]]` \u2014 1D or 2D evenly spaced parameter grid (each dimension\n     has at least 3 values; total Cartesian product between 9 and 49 combinations).\n3. Optional: `def valid(**params) -> bool:` returning False for invalid combinations (e.g. `fast < slow`).\n4. Required: `def signal(df: pd.DataFrame, **params) -> np.ndarray:`\n   - Must return a 1D `numpy.ndarray` of shape `(len(df),)` containing ONLY finite `0.0` or `1.0`.\n   - Must be vectorized (fast on 80,000 rows; avoid slow Python bar-by-bar loops).\n   - Must zero out warmup bars where indicators are undefined.\n   - Must NEVER use future data (`center=True`, negative `.shift(-k)`, `.bfill()`, or full-series stats).\n",
+  "slots": [
+    {
+      "slot_id": "slot_01",
+      "family": "trend_momentum",
+      "title": "Dual-EMA Trend Crossover",
+      "instruction": "Design a dual exponential moving average crossover strategy capturing medium-horizon trend persistence.",
+      "user_prompt": "Slot ID: slot_01\nMechanism Family: trend_momentum\nHypothesis Brief: Dual-EMA Trend Crossover \u2014 Design a dual exponential moving average crossover strategy capturing medium-horizon trend persistence.\n\nSet `NAME = 'slot_01'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_02",
+      "family": "trend_momentum",
+      "title": "Donchian Channel Breakout",
+      "instruction": "Design a rolling high/low channel breakout hypothesis entering on upside range expansion and exiting on lower-band breakdown.",
+      "user_prompt": "Slot ID: slot_02\nMechanism Family: trend_momentum\nHypothesis Brief: Donchian Channel Breakout \u2014 Design a rolling high/low channel breakout hypothesis entering on upside range expansion and exiting on lower-band breakdown.\n\nSet `NAME = 'slot_02'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_03",
+      "family": "trend_momentum",
+      "title": "Multi-Bar Return Autocorrelation",
+      "instruction": "Design a time-series momentum strategy going long when cumulative trailing log-return exceeds a volatility-scaled threshold.",
+      "user_prompt": "Slot ID: slot_03\nMechanism Family: trend_momentum\nHypothesis Brief: Multi-Bar Return Autocorrelation \u2014 Design a time-series momentum strategy going long when cumulative trailing log-return exceeds a volatility-scaled threshold.\n\nSet `NAME = 'slot_03'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_04",
+      "family": "trend_momentum",
+      "title": "Moving-Average Slope Acceleration",
+      "instruction": "Design a trend-acceleration hypothesis requiring both price above a slow moving average and positive moving-average slope.",
+      "user_prompt": "Slot ID: slot_04\nMechanism Family: trend_momentum\nHypothesis Brief: Moving-Average Slope Acceleration \u2014 Design a trend-acceleration hypothesis requiring both price above a slow moving average and positive moving-average slope.\n\nSet `NAME = 'slot_04'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_05",
+      "family": "trend_momentum",
+      "title": "Rolling VWAP Trend Persistence",
+      "instruction": "Design a rolling volume-weighted average price (VWAP) trend hypothesis holding long while close stays above rolling VWAP by a buffer.",
+      "user_prompt": "Slot ID: slot_05\nMechanism Family: trend_momentum\nHypothesis Brief: Rolling VWAP Trend Persistence \u2014 Design a rolling volume-weighted average price (VWAP) trend hypothesis holding long while close stays above rolling VWAP by a buffer.\n\nSet `NAME = 'slot_05'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_06",
+      "family": "mean_reversion",
+      "title": "Short-Horizon Pullback Snapback",
+      "instruction": "Design a short-horizon mean-reversion strategy buying sharp multi-hour dips below a rolling mean and exiting on recovery.",
+      "user_prompt": "Slot ID: slot_06\nMechanism Family: mean_reversion\nHypothesis Brief: Short-Horizon Pullback Snapback \u2014 Design a short-horizon mean-reversion strategy buying sharp multi-hour dips below a rolling mean and exiting on recovery.\n\nSet `NAME = 'slot_06'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_07",
+      "family": "mean_reversion",
+      "title": "Rolling Z-Score Overextension",
+      "instruction": "Design a rolling z-score strategy entering long when standardized price deviation is deeply negative and exiting when it normalizes.",
+      "user_prompt": "Slot ID: slot_07\nMechanism Family: mean_reversion\nHypothesis Brief: Rolling Z-Score Overextension \u2014 Design a rolling z-score strategy entering long when standardized price deviation is deeply negative and exiting when it normalizes.\n\nSet `NAME = 'slot_07'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_08",
+      "family": "mean_reversion",
+      "title": "Up/Down Move Ratio Exhaustion",
+      "instruction": "Design a vectorized Wilder/RSI-style exhaustion hypothesis buying oversold selling pressure and exiting above a neutral threshold.",
+      "user_prompt": "Slot ID: slot_08\nMechanism Family: mean_reversion\nHypothesis Brief: Up/Down Move Ratio Exhaustion \u2014 Design a vectorized Wilder/RSI-style exhaustion hypothesis buying oversold selling pressure and exiting above a neutral threshold.\n\nSet `NAME = 'slot_08'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_09",
+      "family": "mean_reversion",
+      "title": "Lower-Band Reversal with Trend Guard",
+      "instruction": "Design a lower Bollinger-band mean-reversion strategy that only enters dips when a slower trend filter is non-negative.",
+      "user_prompt": "Slot ID: slot_09\nMechanism Family: mean_reversion\nHypothesis Brief: Lower-Band Reversal with Trend Guard \u2014 Design a lower Bollinger-band mean-reversion strategy that only enters dips when a slower trend filter is non-negative.\n\nSet `NAME = 'slot_09'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_10",
+      "family": "mean_reversion",
+      "title": "Intraday Wick Rejection Bounce",
+      "instruction": "Design a candlestick lower-wick rejection hypothesis capturing intrabar liquidity sweeps that close near the bar high.",
+      "user_prompt": "Slot ID: slot_10\nMechanism Family: mean_reversion\nHypothesis Brief: Intraday Wick Rejection Bounce \u2014 Design a candlestick lower-wick rejection hypothesis capturing intrabar liquidity sweeps that close near the bar high.\n\nSet `NAME = 'slot_10'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_11",
+      "family": "volatility_regime",
+      "title": "Calm-Regime Volatility Carry",
+      "instruction": "Design a volatility-regime timing hypothesis that stays long during low realized-volatility regimes and moves to cash during turbulence.",
+      "user_prompt": "Slot ID: slot_11\nMechanism Family: volatility_regime\nHypothesis Brief: Calm-Regime Volatility Carry \u2014 Design a volatility-regime timing hypothesis that stays long during low realized-volatility regimes and moves to cash during turbulence.\n\nSet `NAME = 'slot_11'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_12",
+      "family": "volatility_regime",
+      "title": "Volatility Squeeze Breakout",
+      "instruction": "Design a volatility-compression breakout strategy entering when tight rolling range expands alongside upward close momentum.",
+      "user_prompt": "Slot ID: slot_12\nMechanism Family: volatility_regime\nHypothesis Brief: Volatility Squeeze Breakout \u2014 Design a volatility-compression breakout strategy entering when tight rolling range expands alongside upward close momentum.\n\nSet `NAME = 'slot_12'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_13",
+      "family": "volatility_regime",
+      "title": "Parkinson Range Volatility Filter",
+      "instruction": "Design a high-low range (Parkinson) volatility filter combining upside trend with a rolling upper cap on range volatility.",
+      "user_prompt": "Slot ID: slot_13\nMechanism Family: volatility_regime\nHypothesis Brief: Parkinson Range Volatility Filter \u2014 Design a high-low range (Parkinson) volatility filter combining upside trend with a rolling upper cap on range volatility.\n\nSet `NAME = 'slot_13'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_14",
+      "family": "volatility_regime",
+      "title": "Downside Semivolatility Asymmetry",
+      "instruction": "Design a hypothesis comparing rolling upside vs downside return variance, holding long when upside variance dominates downside risk.",
+      "user_prompt": "Slot ID: slot_14\nMechanism Family: volatility_regime\nHypothesis Brief: Downside Semivolatility Asymmetry \u2014 Design a hypothesis comparing rolling upside vs downside return variance, holding long when upside variance dominates downside risk.\n\nSet `NAME = 'slot_14'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_15",
+      "family": "volatility_regime",
+      "title": "Volatility-of-Volatility Stabilization",
+      "instruction": "Design a regime-stability strategy that exits to cash when realized volatility spikes abruptly above its own trailing baseline.",
+      "user_prompt": "Slot ID: slot_15\nMechanism Family: volatility_regime\nHypothesis Brief: Volatility-of-Volatility Stabilization \u2014 Design a regime-stability strategy that exits to cash when realized volatility spikes abruptly above its own trailing baseline.\n\nSet `NAME = 'slot_15'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_16",
+      "family": "volume_liquidity",
+      "title": "Volume-Confirmed Upside Breakout",
+      "instruction": "Design a breakout strategy requiring close above a rolling high confirmed by a simultaneous surge in relative volume.",
+      "user_prompt": "Slot ID: slot_16\nMechanism Family: volume_liquidity\nHypothesis Brief: Volume-Confirmed Upside Breakout \u2014 Design a breakout strategy requiring close above a rolling high confirmed by a simultaneous surge in relative volume.\n\nSet `NAME = 'slot_16'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_17",
+      "family": "volume_liquidity",
+      "title": "On-Balance Volume Trend Alignment",
+      "instruction": "Design an on-balance-volume (OBV) flow hypothesis holding long when cumulative signed volume trends above its moving average.",
+      "user_prompt": "Slot ID: slot_17\nMechanism Family: volume_liquidity\nHypothesis Brief: On-Balance Volume Trend Alignment \u2014 Design an on-balance-volume (OBV) flow hypothesis holding long when cumulative signed volume trends above its moving average.\n\nSet `NAME = 'slot_17'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_18",
+      "family": "volume_liquidity",
+      "title": "Amihud Illiquidity Regime Filter",
+      "instruction": "Design a liquidity-impact hypothesis using rolling |return| / dollar-volume to avoid thin-liquidity drawdown spikes.",
+      "user_prompt": "Slot ID: slot_18\nMechanism Family: volume_liquidity\nHypothesis Brief: Amihud Illiquidity Regime Filter \u2014 Design a liquidity-impact hypothesis using rolling |return| / dollar-volume to avoid thin-liquidity drawdown spikes.\n\nSet `NAME = 'slot_18'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_19",
+      "family": "volume_liquidity",
+      "title": "Volume Dry-Up Consolidation Entry",
+      "instruction": "Design a hypothesis entering after abnormally quiet volume consolidation followed by a positive directional bar.",
+      "user_prompt": "Slot ID: slot_19\nMechanism Family: volume_liquidity\nHypothesis Brief: Volume Dry-Up Consolidation Entry \u2014 Design a hypothesis entering after abnormally quiet volume consolidation followed by a positive directional bar.\n\nSet `NAME = 'slot_19'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_20",
+      "family": "volume_liquidity",
+      "title": "Climax-Volume Exhaustion Guard",
+      "instruction": "Design a trend strategy that temporarily steps to cash after extreme blow-off volume spikes accompanied by wide bars.",
+      "user_prompt": "Slot ID: slot_20\nMechanism Family: volume_liquidity\nHypothesis Brief: Climax-Volume Exhaustion Guard \u2014 Design a trend strategy that temporarily steps to cash after extreme blow-off volume spikes accompanied by wide bars.\n\nSet `NAME = 'slot_20'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_21",
+      "family": "calendar_microstructure",
+      "title": "UTC Session Handoff Momentum",
+      "instruction": "Design an intraday UTC-hour hypothesis holding long during specific active trading-session windows conditional on trailing trend.",
+      "user_prompt": "Slot ID: slot_21\nMechanism Family: calendar_microstructure\nHypothesis Brief: UTC Session Handoff Momentum \u2014 Design an intraday UTC-hour hypothesis holding long during specific active trading-session windows conditional on trailing trend.\n\nSet `NAME = 'slot_21'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_22",
+      "family": "calendar_microstructure",
+      "title": "Day-of-Week Liquidity Timing",
+      "instruction": "Design a day-of-week microstructure strategy adjusting spot exposure across weekday vs weekend sessions with a trend overlay.",
+      "user_prompt": "Slot ID: slot_22\nMechanism Family: calendar_microstructure\nHypothesis Brief: Day-of-Week Liquidity Timing \u2014 Design a day-of-week microstructure strategy adjusting spot exposure across weekday vs weekend sessions with a trend overlay.\n\nSet `NAME = 'slot_22'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_23",
+      "family": "calendar_microstructure",
+      "title": "24-Hour Rolling Session Continuation",
+      "instruction": "Design a 24-hour (daily-cycle) return continuation hypothesis exploiting recurrent intraday positioning flows.",
+      "user_prompt": "Slot ID: slot_23\nMechanism Family: calendar_microstructure\nHypothesis Brief: 24-Hour Rolling Session Continuation \u2014 Design a 24-hour (daily-cycle) return continuation hypothesis exploiting recurrent intraday positioning flows.\n\nSet `NAME = 'slot_23'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_24",
+      "family": "calendar_microstructure",
+      "title": "Intraday Open-to-Close Drift Filter",
+      "instruction": "Design a hypothesis measuring rolling average intrabar close-vs-open return sign to stay long only during persistent buying pressure.",
+      "user_prompt": "Slot ID: slot_24\nMechanism Family: calendar_microstructure\nHypothesis Brief: Intraday Open-to-Close Drift Filter \u2014 Design a hypothesis measuring rolling average intrabar close-vs-open return sign to stay long only during persistent buying pressure.\n\nSet `NAME = 'slot_24'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_25",
+      "family": "calendar_microstructure",
+      "title": "Weekly Cycle Momentum Reset",
+      "instruction": "Design a weekly-horizon (168-hour) momentum persistence strategy aligned with recurring institutional rebalancing cycles.",
+      "user_prompt": "Slot ID: slot_25\nMechanism Family: calendar_microstructure\nHypothesis Brief: Weekly Cycle Momentum Reset \u2014 Design a weekly-horizon (168-hour) momentum persistence strategy aligned with recurring institutional rebalancing cycles.\n\nSet `NAME = 'slot_25'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_26",
+      "family": "composite_defense",
+      "title": "Trend with Trailing Drawdown Circuit Breaker",
+      "instruction": "Design a trend-following strategy paired with a rolling peak-to-close drawdown circuit breaker that cuts exposure during crashes.",
+      "user_prompt": "Slot ID: slot_26\nMechanism Family: composite_defense\nHypothesis Brief: Trend with Trailing Drawdown Circuit Breaker \u2014 Design a trend-following strategy paired with a rolling peak-to-close drawdown circuit breaker that cuts exposure during crashes.\n\nSet `NAME = 'slot_26'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_27",
+      "family": "composite_defense",
+      "title": "Volatility-Adjusted Risk-Reward Momentum",
+      "instruction": "Design a trailing Sharpe-like signal (rolling mean return divided by rolling std) going long above a positive hurdle.",
+      "user_prompt": "Slot ID: slot_27\nMechanism Family: composite_defense\nHypothesis Brief: Volatility-Adjusted Risk-Reward Momentum \u2014 Design a trailing Sharpe-like signal (rolling mean return divided by rolling std) going long above a positive hurdle.\n\nSet `NAME = 'slot_27'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_28",
+      "family": "composite_defense",
+      "title": "Dual-Timeframe Trend Alignment",
+      "instruction": "Design a multi-horizon alignment strategy requiring both fast (hours) and slow (multi-day) trend filters to agree.",
+      "user_prompt": "Slot ID: slot_28\nMechanism Family: composite_defense\nHypothesis Brief: Dual-Timeframe Trend Alignment \u2014 Design a multi-horizon alignment strategy requiring both fast (hours) and slow (multi-day) trend filters to agree.\n\nSet `NAME = 'slot_28'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_29",
+      "family": "composite_defense",
+      "title": "Efficiency-Ratio Adaptive Trend",
+      "instruction": "Design a Kaufman-style efficiency ratio (net displacement / path length) filter holding long only during clean directional trends.",
+      "user_prompt": "Slot ID: slot_29\nMechanism Family: composite_defense\nHypothesis Brief: Efficiency-Ratio Adaptive Trend \u2014 Design a Kaufman-style efficiency ratio (net displacement / path length) filter holding long only during clean directional trends.\n\nSet `NAME = 'slot_29'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    },
+    {
+      "slot_id": "slot_30",
+      "family": "composite_defense",
+      "title": "Composite Drift, Volume & Calm-Vol Gate",
+      "instruction": "Design a three-factor composite gate combining positive rolling drift, above-baseline volume participation, and bounded volatility.",
+      "user_prompt": "Slot ID: slot_30\nMechanism Family: composite_defense\nHypothesis Brief: Composite Drift, Volume & Calm-Vol Gate \u2014 Design a three-factor composite gate combining positive rolling drift, above-baseline volume participation, and bounded volatility.\n\nSet `NAME = 'slot_30'`.\nReturn ONLY the complete Python module inside a single ```python ... ``` code block."
+    }
+  ]
+}

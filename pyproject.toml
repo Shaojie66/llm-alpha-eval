@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llm-alpha-eval"
+version = "0.1.0"
+description = "Benchmarking LLM-generated trading hypotheses under causal, permutation, and multiple-testing controls"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "requests>=2.32",
+    "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.8",
+    "mypy>=1.13",
+    "pandas-stubs",
+    "types-requests",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/alpha_eval"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+exclude = ["corpus"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/alpha_eval/llm/prompts.py" = ["E501"]
+
+[tool.mypy]
+files = ["src", "scripts", "vignettes", "tests"]
+python_version = "3.11"
+ignore_missing_imports = true
+check_untyped_defs = true
+disallow_untyped_defs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
